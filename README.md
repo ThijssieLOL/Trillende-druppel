@@ -10,6 +10,8 @@ f₂ = C · √(4πσ / 3M),  met Rayleigh: C = √8 / (2π) ≈ 0,450.
 | [main.tex](main.tex), [content/](content/), [references.bib](references.bib), [images/](images/) | Verslag (REVTeX-template), gekoppeld aan Overleaf |
 | [onderzoeksvoorstel.tex](onderzoeksvoorstel.tex) | Onderzoeksvoorstel (LaTeX-versie van het Word-template; in Overleaf via *Menu → Main document* compileren) |
 | [labjournaal/labjournaal_trillende_druppel.ipynb](labjournaal/labjournaal_trillende_druppel.ipynb) | Labjournaal (cursustemplate) |
+| [analyse/](analyse/) | Analysescripts: video → frequentie per druppel → fit van n en C met strijdigheidstoets; simulatie om de keten te testen (zie [analyse/README.md](analyse/README.md)) |
+| [metingen/massa.csv](metingen/massa.csv) | Wegingen per pipet (invullen op de meetdag) |
 | [bronnen/](bronnen/) | Handleiding eindproject, theorie Val met wrijving, template onderzoeksvoorstel |
 
 Literatuuroverzicht: [Literatuuronderzoek trillende druppel](https://claude.ai/artifact/SFaXARnA2wyNokkeJ9WDs8).

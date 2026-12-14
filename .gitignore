@@ -25,3 +25,7 @@ data/
 
 # Lokaal
 *.code-workspace
+
+# Analyse: testdata en lokale resultaten
+analyse/testdata/
+analyse/resultaten/
