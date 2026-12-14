@@ -125,9 +125,8 @@ def rapport(res, data):
     return "\n".join(regels)
 
 
-def plot(res, data, pad):
-    import matplotlib
-    matplotlib.use("Agg")
+def plot(res, data, pad=None):
+    """Eindfiguur; geeft de figuur terug (en slaat op als pad)."""
     import matplotlib.pyplot as plt
 
     f, u_f, M, u_M, x, u_x = (res[k] for k in ("f", "u_f", "M", "u_M", "x", "u_x"))
@@ -163,11 +162,14 @@ def plot(res, data, pad):
               title="Is C constant over de groottes?")
     ax[2].legend()
     fig.tight_layout()
-    fig.savefig(pad, dpi=130)
-    plt.close(fig)
+    if pad:
+        fig.savefig(pad, dpi=130)
+    return fig
 
 
 def main():
+    import matplotlib
+    matplotlib.use("Agg")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--freq", default="resultaten/frequenties.csv")
     ap.add_argument("--massa", default="../metingen/massa.csv")

@@ -171,9 +171,8 @@ def fit_trilling(t, y, sla_perioden_over=1.0):
 
 
 # ------------------------------------------------------------------ plotten
-def plot_trilling(t, y, fit: Fit, keep, titel, pad_png):
-    import matplotlib
-    matplotlib.use("Agg")
+def plot_trilling(t, y, fit: Fit, keep, titel, pad_png=None):
+    """Controleplot van één druppel; geeft de figuur terug (en slaat op als pad_png)."""
     import matplotlib.pyplot as plt
 
     t = t - t[0]
@@ -199,8 +198,9 @@ def plot_trilling(t, y, fit: Fit, keep, titel, pad_png):
     ax[2].set_ylabel("spectrum")
     ax[2].legend()
     fig.tight_layout()
-    fig.savefig(pad_png, dpi=120)
-    plt.close(fig)
+    if pad_png:
+        fig.savefig(pad_png, dpi=120)
+    return fig
 
 
 # ---------------------------------------------------------- alles per video
@@ -215,11 +215,14 @@ def meet_video(pad, fps, plotmap=None, sla_perioden_over=1.0, **kw):
         except RuntimeError as e:
             print(f"  {naam} druppel {k}: {e}")
             continue
-        r = {"video": naam, "druppel": k, **asdict(fit),
-             "oppervlak_px": float(np.median(d[:, 4]))}
+        r = {"video": naam, "druppel": k, **{a: float(b) if not isinstance(b, int) else b
+                                                for a, b in asdict(fit).items()},
+             "oppervlak_px": float(np.median(d[:, 4])), "t": t, "y": y, "keep": keep, "fit": fit}
         resultaten.append(r)
         if plotmap:
             os.makedirs(plotmap, exist_ok=True)
-            plot_trilling(t, y, fit, keep, f"{naam}, druppel {k}",
-                          os.path.join(plotmap, f"{naam}_druppel{k}.png"))
+            import matplotlib.pyplot as plt
+            fig = plot_trilling(t, y, fit, keep, f"{naam}, druppel {k}",
+                                os.path.join(plotmap, f"{naam}_druppel{k}.png"))
+            plt.close(fig)
     return resultaten

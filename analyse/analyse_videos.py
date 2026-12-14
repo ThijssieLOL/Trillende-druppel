@@ -20,6 +20,8 @@ from druppel import meet_video
 
 
 def main():
+    import matplotlib
+    matplotlib.use("Agg")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("opnames", nargs="+")
     ap.add_argument("--fps", type=float, required=True)
