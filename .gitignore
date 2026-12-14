@@ -1,0 +1,27 @@
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*Notes.bib
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Ruwe opnames (te groot voor git)
+data/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.cine
+*.tif
+
+# Lokaal
+*.code-workspace
