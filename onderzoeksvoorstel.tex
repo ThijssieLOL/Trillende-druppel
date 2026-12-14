@@ -12,6 +12,7 @@
 \usepackage[numbers]{natbib}
 \usepackage[hidelinks]{hyperref}
 
+% SCHETS: alle lopende tekst hieronder is een eerste opzet om zelf te verbeteren.
 \newcommand{\titel}{De trillende druppel: toetsing van de Rayleigh-frequentie aan vallende waterdruppels}
 \newcommand{\auteurs}{Naam 1, Naam 2, Naam 3}
 
@@ -30,6 +31,23 @@
 % waarom je dat gaat onderzoeken en welke resultaten je verwacht te vinden
 % (onderwerp, aanpak en verwacht resultaat).
 
+Een vallende waterdruppel is niet bolvormig: direct na het loskomen van een pipet
+trilt hij afwisselend tussen een afgeplatte en een uitgerekte vorm. Lord Rayleigh
+leidde in 1879 af dat de frequentie van deze grondtrilling ($l=2$) alleen afhangt van
+de oppervlaktespanning $\sigma$ en de massa $M$ van de druppel:
+$f_2 = C\sqrt{4\pi\sigma/(3M)}$ met $C=\sqrt{8}/(2\pi)\approx 0{,}450$
+\cite{rayleigh1879,lamb1932}. In dit onderzoek toetsen wij deze voorspelling voor
+millimeterdruppels water. We laten druppels van verschillende grootte uit pipetten
+met verschillende punten vallen, filmen ze met een hogesnelheidscamera en bepalen de
+trillingsfrequentie uit de vervorming van het silhouet. De massa per druppel bepalen
+we door een groot aantal druppels te wegen. Uit een log-log-fit van $f_2$ tegen $M$
+toetsen we eerst of de frequentie schaalt als $M^{-1/2}$, zoals dimensieanalyse
+voorspelt. Daarna bepalen we met de literatuurwaarde van $\sigma$ de constante $C$ en
+vergelijken die met Rayleighs waarde. We verwachten een exponent van $-0{,}5$ en een
+waarde van $C$ die binnen ongeveer 1\,\% met $0{,}450$ overeenkomt. Afwijkingen bij
+de grootste of kleinste druppels zouden wijzen op effecten die het model niet bevat,
+zoals niet-lineariteit bij grote amplitude of luchtweerstand \cite{becker1991}.
+
 
 %-------------------------------------------------------------------------
 \section*{Beschrijving van het voorgestelde onderzoek}
@@ -40,23 +58,86 @@
 
 \subsection*{Achtergrond en onderzoeksvraag}
 
+Druppeltrillingen worden in onderzoek gebruikt om oppervlaktespanning en
+viscositeit te meten, bijvoorbeeld bij inkjetdruppels \cite{staat2017}, maar vrijwel
+altijd met microdruppels of zwevende druppels. Een recente studie aan een
+waterdruppel die van een naald valt, vond dat de grondmode overheerst en dat de
+periode overeenkomt met de theorie \cite{zhang2020}. Wij onderzoeken of deze
+overeenkomst ook kwantitatief en over een bereik aan druppelgroottes standhoudt met
+practicumapparatuur. Onze onderzoeksvraag is: \emph{beschrijft de Rayleigh-formule de
+trillingsfrequentie van vallende waterdruppels?} Concreet: (1) schaalt $f_2$ als
+$M^{-1/2}$, en (2) is de constante $C$ gelijk aan $\sqrt{8}/(2\pi)$?
+
 \subsection*{Theorie}
+
+Oppervlaktespanning probeert de druppel bolvormig te maken; door zijn traagheid
+schiet de druppel door en gaat hij trillen. Voor een wrijvingsloze druppel met kleine
+amplitude geeft Rayleigh voor mode $l$ \cite{rayleigh1879,lamb1932}
+\begin{equation}
+  \omega_l^2 = l(l-1)(l+2)\,\frac{\sigma}{\rho R^3}.
+\end{equation}
+Met $M=\tfrac43\pi R^3\rho$ en $f=\omega/2\pi$ volgt voor de grondmode
+\begin{equation}
+  f_2 = C\sqrt{\frac{4\pi\sigma}{3M}}, \qquad C=\frac{\sqrt 8}{2\pi}\approx 0{,}450 .
+  \label{eq:f2}
+\end{equation}
+Dimensieanalyse legt de vorm $f\propto\sqrt{\sigma/M}$ vast; alleen de afleiding
+levert de waarde van $C$. De dichtheid en straal hoeven we in deze vorm niet te kennen.
+Voor water ($\sigma\approx 0{,}072$\,N/m) en een straal van 2\,mm verwachten we
+$f_2\approx 43$\,Hz. De invloed van de lucht is ongeveer $0{,}04\,\%$ en
+verwaarloosbaar; viscositeit dempt de trilling, maar verandert de frequentie bij
+water nauwelijks. Boven een amplitude van ongeveer 10\,\% van de straal hangt de
+frequentie licht van de amplitude af \cite{becker1991}.
 
 \subsection*{Opstelling en meetmethode}
 
+Druppels vallen uit minstens vijf pipetten of naalden met verschillende punt, zodat
+de straal ruwweg tussen 1,5 en 3\,mm ligt ($f_2\approx 23$--$66$\,Hz). Een
+hogesnelheidscamera (bij voorkeur $\geq 500$\,fps) filmt de eerste 5--10\,cm van de
+val tegen een egale achtergrondverlichting, zodat de druppel als scherp silhouet
+verschijnt. Per pipet filmen we ongeveer tien druppels. Daarna vangen we bij
+dezelfde druppelsnelheid 50 druppels op in een getarreerd bekertje en bepalen zo de
+massa per druppel. We werken met gedemineraliseerd water en schoon gespoeld
+glaswerk, omdat vervuiling de oppervlaktespanning met procenten kan verlagen. De
+watertemperatuur meten we aan begin en eind van elke sessie; een referentiepipet
+filmen we aan begin en eind als controle op vervuiling.
+
 \subsection*{Data-analyse}
 
+Per videobeeld bepalen we met beeldanalyse (OpenCV) de contour van de druppel en
+fitten we een ellips; de verhouding tussen de assen geeft de vervorming in de tijd.
+Aan dit signaal fitten we een gedempte sinus,
+$A_0 e^{-t/\tau}\cos(2\pi f t+\varphi)+c$, vanaf de tweede periode om het
+niet-lineaire begin over te slaan. Per pipet middelen we $f_2$ en bepalen we de
+standaardfout. Met een spectrum (FFT) en de vorm van de vervorming controleren we
+dat we de mode $l=2$ meten. Eerst fitten we $\log f_2$ tegen $\log M$ met vrije
+helling $n$ (verwacht $-0{,}5$). Daarna fitten we vergelijking~\eqref{eq:f2} gewogen
+door de oorsprong met $C$ als enige parameter, met $\sigma$ uit de literatuur bij de
+gemeten temperatuur. De onzekerheid in $\sigma$ geldt voor alle punten tegelijk en
+nemen we na de fit mee als systematische fout. We verwachten $C$ tot op ongeveer
+1\,\% te bepalen. Met synthetische data uit het model testen we vooraf of onze
+analyse de ingevoerde $C$ terugvindt.
+
 \subsection*{Proof of concept}
+
+% TODO: invullen na de eerste proefmeting (een stilstaand beeld van een trillende
+% druppel en een eerste plot van de vervorming tegen de tijd met fit).
+Een eerste proefopname van \ldots\ laat zien dat \ldots
 
 
 %-------------------------------------------------------------------------
 \section*{Beschrijving van het tijdspad}
 % Welke activiteiten wanneer? Geef zachte en harde deadlines.
-\begin{tabular}{lll}
+% TODO: weeknummers en data controleren op het rooster in Brightspace.
+\begin{tabular}{lp{7cm}l}
   \hline
   \textbf{Wanneer} & \textbf{Activiteit} & \textbf{Deadline} \\
   \hline
-   &  &  \\
+  Week 2.4 & Brainstorm, proefmetingen, literatuur, analysescript & \\
+  Week 3.1 & Onderzoeksvoorstel schrijven & vr 22:00 (hard) \\
+  Week 3.1--3.2 & Metingen water, alle pipetten & data compleet (zacht) \\
+  Week 3.2--3.3 & Analyse, herhaalmetingen, draft verslag & draft voor peer feedback (hard) \\
+  Week 3.4 & Verslag afronden & vr 22:00 (hard) \\
   \hline
 \end{tabular}
 
@@ -66,6 +147,14 @@
 % Welke veiligheidsrisico's zijn er en hoe minimaliseer je ze?
 % Let op: het plan kan worden afgekeurd als de risico's niet in kaart zijn
 % gebracht of er onvoldoende is nagedacht over het minimaliseren ervan.
+
+De risico's zijn beperkt. Water in de buurt van de camera, lamp en voedingen kan
+kortsluiting of schade geven; we houden elektrische apparatuur buiten de valbaan,
+vangen druppels op in een bak en dweilen gemorst water direct op (ook tegen
+uitglijden). Glazen pipetten kunnen breken; we werken voorzichtig en ruimen
+glasscherven met stoffer en blik op. Felle verlichting kijken we niet direct in, en
+een lamp die warm wordt raken we alleen aan de behuizing aan. Mochten we als
+uitbreiding ethanol gebruiken, dan houden we die weg van hete lampen en open vuur.
 
 
 %-------------------------------------------------------------------------
