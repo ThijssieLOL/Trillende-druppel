@@ -8,6 +8,7 @@ f₂ = C · √(4πσ / 3M),  met Rayleigh: C = √8 / (2π) ≈ 0,450.
 | Map / bestand | Wat |
 |---|---|
 | [main.tex](main.tex), [content/](content/), [references.bib](references.bib), [images/](images/) | Verslag (REVTeX-template), gekoppeld aan Overleaf |
+| [onderzoeksvoorstel.tex](onderzoeksvoorstel.tex) | Onderzoeksvoorstel (LaTeX-versie van het Word-template; in Overleaf via *Menu → Main document* compileren) |
 | [labjournaal/labjournaal_trillende_druppel.ipynb](labjournaal/labjournaal_trillende_druppel.ipynb) | Labjournaal (cursustemplate) |
 | [bronnen/](bronnen/) | Handleiding eindproject, theorie Val met wrijving, template onderzoeksvoorstel |
 
