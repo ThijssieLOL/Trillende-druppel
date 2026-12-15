@@ -43,8 +43,8 @@ trillingsfrequentie uit de vervorming van het silhouet. De massa per druppel bep
 we door een groot aantal druppels te wegen. Uit een log-log-fit van $f_2$ tegen $M$
 toetsen we eerst of de frequentie schaalt als $M^{-1/2}$, zoals dimensieanalyse
 voorspelt. Daarna bepalen we met de literatuurwaarde van $\sigma$ de constante $C$ en
-vergelijken die met Rayleighs waarde. Als uitbreiding meten we water-ethanolmengsels, om te toetsen
-dat $C$ niet van de vloeistof afhangt. We verwachten een exponent van $-0{,}5$ en een
+vergelijken die met Rayleighs waarde. Met water-ethanolmengsels, die een lagere $\sigma$ hebben, toetsen we
+of de frequentie schaalt als $\sigma^{1/2}$. We verwachten exponenten van $-0{,}5$ en $0{,}5$ en een
 waarde van $C$ die binnen ongeveer 1\,\% met $0{,}450$ overeenkomt. Afwijkingen bij
 de grootste of kleinste druppels zouden wijzen op effecten die het model niet bevat,
 zoals niet-lineariteit bij grote amplitude of luchtweerstand \cite{becker1991}.
@@ -65,8 +65,8 @@ een contactloze tensiometer, waarmee bijvoorbeeld zwevende gesmolten metalen wor
 gemeten \cite{staat2017,lohofer2020}. Dat werkt alleen als de formule van Rayleigh klopt. Bij een waterdruppel die van een naald valt, past de
 periode bij de grondmode \cite{zhang2020}, en wij toetsen dit systematisch over een bereik
 aan druppelgroottes. Onze onderzoeksvraag is: \emph{beschrijft de
-Rayleigh-formule de trillingsfrequentie van vallende waterdruppels?} Concreet: (1) schaalt
-$f_2$ als $M^{-1/2}$, en (2) is de constante $C$ gelijk aan $\sqrt{8}/(2\pi)$?
+Rayleigh-formule de trillingsfrequentie van vallende druppels?} Concreet: schaalt $f_2$
+(1) als $M^{-1/2}$ en (2) als $\sigma^{1/2}$, en (3) is $C$ gelijk aan $\sqrt{8}/(2\pi)$?
 
 \subsection*{Theorie}
 
@@ -98,23 +98,18 @@ eind van elke sessie.
 \subsection*{Meetplan}
 Twee middagen van twee uur. Dag 1: opbouw en camera-instellingen (circa
 45 minuten), daarna de volledige waterreeks. Dag 2: een deel van de waterreeks
-herhalen met vers water (reproduceerbaarheid), daarna als uitbreiding
-water-ethanolmengsels (5, 10 en 20 massaprocent, afgewogen) met drie of vier pipetten. Volgens
-vergelijking~\eqref{eq:f2} hangt $C$ niet van de vloeistof af; met tabelwaarden van
-$\sigma$ toetsen we zo $f_2\propto\sqrt{\sigma}$. Mengsels maken we vers en dekken we af (verdamping).
+herhalen met vers water (reproduceerbaarheid), daarna voor deelvraag~2
+water-ethanolmengsels (5, 10 en 20 massaprocent, afgewogen; $\sigma$ daalt van 72 tot circa 38\,mN/m \cite{vazquez1995}) met drie of vier pipetten, vers gemaakt en afgedekt.
 
 \subsection*{Data-analyse}
 
-Per videobeeld fitten we met OpenCV een ellips aan het silhouet; de asverhouding
-geeft de vervorming in de tijd.
+Per beeld geeft een ellipsfit (OpenCV) aan het silhouet de asverhouding.
 Aan dit signaal fitten we een gedempte cosinus,
-$A_0 e^{-t/\tau}\cos(2\pi f t+\varphi)+c$, vanaf de tweede periode om het
-niet-lineaire begin over te slaan. Per pipet middelen we $f_2$ (met standaardfout). Met een spectrum (FFT) en de vorm van de vervorming controleren we
-dat we de mode $l=2$ meten. Eerst fitten we $\log f_2$ tegen $\log M$ met vrije
-helling $n$ (verwacht $-0{,}5$). Daarna fitten we vergelijking~\eqref{eq:f2} gewogen
+$A_0 e^{-t/\tau}\cos(2\pi f t+\varphi)+c$, vanaf de tweede periode (niet-lineair begin). Per pipet middelen we $f_2$ (met standaardfout). Een spectrum (FFT) bevestigt mode $l=2$. We fitten $\log f_2$ tegen $\log M$ (verwachte helling $-0{,}5$) en vergelijking~\eqref{eq:f2} gewogen
 door de oorsprong met $C$ als enige parameter, met $\sigma$ uit de literatuur bij de
-gemeten temperatuur. De onzekerheid in $\sigma$ geldt voor alle punten tegelijk en
-nemen we na de fit mee als systematische fout. Ook toetsen we of $f_2$ verschuift tussen begin en eind van de
+gemeten temperatuur. De onzekerheid in $\sigma$
+nemen we na de fit mee als systematische fout. Voor deelvraag~2 fitten we $\log(f_2\sqrt M)$ tegen
+$\log\sigma$ over water en mengsels (verwachte helling $0{,}5$). Ook toetsen we of $f_2$ verschuift tussen begin en eind van de
 trilling (niet-lineariteit \cite{becker1991}) en of een tweede spectrale piek op
 $1{,}94\,f_2$ ligt, zoals vergelijking~(1) voor $l=3$ voorspelt.
 Op synthetische video's vindt de analyse de ingevoerde $C$ terug.
@@ -156,7 +151,7 @@ vangen druppels op in een bak en dweilen gemorst water direct op (ook tegen
 uitglijden). Glazen pipetten kunnen breken; we werken voorzichtig en ruimen
 glasscherven met stoffer en blik op. Felle verlichting kijken we niet direct in, en
 een lamp die warm wordt raken we alleen aan de behuizing aan. Mochten we als
-uitbreiding ethanol gebruiken, dan houden we die weg van hete lampen en open vuur.
+mengsels ethanol gebruiken, dan houden we die weg van hete lampen en open vuur.
 
 
 %-------------------------------------------------------------------------
