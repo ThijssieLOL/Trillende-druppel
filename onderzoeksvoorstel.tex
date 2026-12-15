@@ -43,7 +43,8 @@ trillingsfrequentie uit de vervorming van het silhouet. De massa per druppel bep
 we door een groot aantal druppels te wegen. Uit een log-log-fit van $f_2$ tegen $M$
 toetsen we eerst of de frequentie schaalt als $M^{-1/2}$, zoals dimensieanalyse
 voorspelt. Daarna bepalen we met de literatuurwaarde van $\sigma$ de constante $C$ en
-vergelijken die met Rayleighs waarde. We verwachten een exponent van $-0{,}5$ en een
+vergelijken die met Rayleighs waarde. Als uitbreiding meten we water-ethanolmengsels, om te toetsen
+dat $C$ niet van de vloeistof afhangt. We verwachten een exponent van $-0{,}5$ en een
 waarde van $C$ die binnen ongeveer 1\,\% met $0{,}450$ overeenkomt. Afwijkingen bij
 de grootste of kleinste druppels zouden wijzen op effecten die het model niet bevat,
 zoals niet-lineariteit bij grote amplitude of luchtweerstand \cite{becker1991}.
@@ -58,20 +59,17 @@ zoals niet-lineariteit bij grote amplitude of luchtweerstand \cite{becker1991}.
 
 \subsection*{Achtergrond en onderzoeksvraag}
 
-Druppeltrillingen worden in onderzoek gebruikt om oppervlaktespanning en
-viscositeit te meten, bijvoorbeeld bij inkjetdruppels \cite{staat2017}, maar vrijwel
-altijd met microdruppels of zwevende druppels. Een recente studie aan een
-waterdruppel die van een naald valt, vond dat de grondmode overheerst en dat de
-periode overeenkomt met de theorie \cite{zhang2020}. Wij onderzoeken of deze
-overeenkomst ook kwantitatief en over een bereik aan druppelgroottes standhoudt met
-practicumapparatuur. Onze onderzoeksvraag is: \emph{beschrijft de Rayleigh-formule de
+Druppeltrillingen worden gebruikt om oppervlaktespanning en viscositeit te meten,
+maar meestal aan microdruppels of zwevende druppels \cite{staat2017}. Bij een
+waterdruppel die van een naald valt, komt de periode overeen met de grondmode uit de
+theorie \cite{zhang2020}. Wij toetsen dit kwantitatief over een bereik aan
+druppelgroottes. Onze onderzoeksvraag is: \emph{beschrijft de Rayleigh-formule de
 trillingsfrequentie van vallende waterdruppels?} Concreet: (1) schaalt $f_2$ als
 $M^{-1/2}$, en (2) is de constante $C$ gelijk aan $\sqrt{8}/(2\pi)$?
 
 \subsection*{Theorie}
 
-Oppervlaktespanning probeert de druppel bolvormig te maken; door zijn traagheid
-schiet de druppel door en gaat hij trillen. Voor een wrijvingsloze druppel met kleine
+Voor een wrijvingsloze druppel met kleine
 amplitude geeft Rayleigh voor mode $l$ \cite{rayleigh1879,lamb1932}
 \begin{equation}
   \omega_l^2 = l(l-1)(l+2)\,\frac{\sigma}{\rho R^3}.
@@ -81,33 +79,35 @@ Met $M=\tfrac43\pi R^3\rho$ en $f=\omega/2\pi$ volgt voor de grondmode
   f_2 = C\sqrt{\frac{4\pi\sigma}{3M}}, \qquad C=\frac{\sqrt 8}{2\pi}\approx 0{,}450 .
   \label{eq:f2}
 \end{equation}
-Rayleigh gaf deze massavorm zelf al: in zijn vergelijking~(10) is de trillingstijd
-evenredig met de wortel uit de massa van de druppel en omgekeerd evenredig met de
-wortel uit de oppervlaktespanning \cite{rayleigh1879}. Dimensieanalyse legt de vorm $f\propto\sqrt{\sigma/M}$ vast; alleen de afleiding
-levert de waarde van $C$. De dichtheid en straal hoeven we in deze vorm niet te kennen.
-Voor water ($\sigma\approx 0{,}072$\,N/m) en een straal van 2\,mm verwachten we
-$f_2\approx 43$\,Hz. De invloed van de lucht is ongeveer $0{,}04\,\%$ en
-verwaarloosbaar; viscositeit dempt de trilling, maar verandert de frequentie bij
-water nauwelijks. Boven een amplitude van ongeveer 10\,\% van de straal hangt de
+Rayleigh gaf deze massavorm zelf al (zijn vergelijking~10) \cite{rayleigh1879}. Dimensieanalyse legt de vorm $f\propto\sqrt{\sigma/M}$ vast; alleen de afleiding
+levert de waarde van $C$. Voor water ($\sigma\approx 0{,}072$\,N/m) en een straal van 2\,mm verwachten we
+$f_2\approx 43$\,Hz. Boven een amplitude van ongeveer 10\,\% van de straal hangt de
 frequentie licht van de amplitude af \cite{becker1991}.
 
 \subsection*{Opstelling en meetmethode}
 
-Druppels vallen uit minstens vijf pipetten of naalden met verschillende punt, zodat
-de straal ruwweg tussen 1,5 en 3\,mm ligt ($f_2\approx 23$--$66$\,Hz). Een
-hogesnelheidscamera (bij voorkeur $\geq 500$\,fps) filmt de eerste 5--10\,cm van de
-val tegen een egale achtergrondverlichting, zodat de druppel als scherp silhouet
-verschijnt. Per pipet filmen we ongeveer tien druppels. Daarna vangen we bij
-dezelfde druppelsnelheid 50 druppels op in een getarreerd bekertje en bepalen zo de
-massa per druppel. We werken met gedemineraliseerd water en schoon gespoeld
-glaswerk, omdat vervuiling de oppervlaktespanning met procenten kan verlagen. De
-watertemperatuur meten we aan begin en eind van elke sessie; een referentiepipet
-filmen we aan begin en eind als controle op vervuiling.
+Druppels vallen uit acht tot tien pipetten en injectienaalden met verschillende
+punt, zodat de straal ruwweg tussen 1 en 3\,mm ligt ($f_2\approx 23$--$120$\,Hz). Een
+hogesnelheidscamera ($\geq 1000$\,fps voor de kleinste druppels) filmt de eerste
+5--10\,cm van de val tegen egaal tegenlicht. Omdat de analyse automatisch is, filmen we per pipet 20--30 druppels.
+Daarna wegen we twee keer 50 druppels bij dezelfde druppelsnelheid. We werken met
+gedemineraliseerd water en gespoeld glaswerk, omdat vervuiling $\sigma$ met
+procenten kan verlagen. Temperatuur en een referentiepipet meten we aan begin en
+eind van elke sessie.
+
+\subsection*{Meetplan}
+We hebben twee middagen van twee uur. Dag 1: opbouw en camera-instellingen (circa
+45 minuten), daarna de volledige waterreeks. Dag 2: een deel van de waterreeks
+herhalen met vers water (reproduceerbaarheid), daarna als uitbreiding
+water-ethanolmengsels (10, 20 en 30\,\%) met drie of vier pipetten. Volgens
+vergelijking~\eqref{eq:f2} hangt $C$ niet van de vloeistof af; met tabelwaarden van
+$\sigma$ toetsen we zo $f_2\propto\sqrt{\sigma}$. Ethanol verdampt, dus we maken de
+mengsels vers en dekken ze af.
 
 \subsection*{Data-analyse}
 
-Per videobeeld bepalen we met beeldanalyse (OpenCV) de contour van de druppel en
-fitten we een ellips; de verhouding tussen de assen geeft de vervorming in de tijd.
+Per videobeeld fitten we met OpenCV een ellips aan het silhouet; de asverhouding
+geeft de vervorming in de tijd.
 Aan dit signaal fitten we een gedempte cosinus,
 $A_0 e^{-t/\tau}\cos(2\pi f t+\varphi)+c$, vanaf de tweede periode om het
 niet-lineaire begin over te slaan. Per pipet middelen we $f_2$ en bepalen we de
@@ -116,9 +116,11 @@ dat we de mode $l=2$ meten. Eerst fitten we $\log f_2$ tegen $\log M$ met vrije
 helling $n$ (verwacht $-0{,}5$). Daarna fitten we vergelijking~\eqref{eq:f2} gewogen
 door de oorsprong met $C$ als enige parameter, met $\sigma$ uit de literatuur bij de
 gemeten temperatuur. De onzekerheid in $\sigma$ geldt voor alle punten tegelijk en
-nemen we na de fit mee als systematische fout. We verwachten $C$ tot op ongeveer
-1\,\% te bepalen. Met synthetische data uit het model testen we vooraf of onze
-analyse de ingevoerde $C$ terugvindt.
+nemen we na de fit mee als systematische fout. Uit dezelfde data toetsen we ook of $f_2$ verschuift tussen begin en eind van de
+trilling (niet-lineariteit \cite{becker1991}) en of een tweede spectrale piek op
+$1{,}94\,f_2$ ligt, zoals vergelijking~(1) voor $l=3$ voorspelt.
+Met synthetische data uit het model testen we vooraf of onze analyse de ingevoerde
+$C$ terugvindt.
 
 \subsection*{Proof of concept}
 
@@ -137,7 +139,8 @@ Een eerste proefopname van \ldots\ laat zien dat \ldots
   \hline
   Week 2.4 & Brainstorm, proefmetingen, literatuur, analysescript & \\
   Week 3.1 & Onderzoeksvoorstel schrijven & vr 22:00 (hard) \\
-  Week 3.1--3.2 & Metingen water, alle pipetten & data compleet (zacht) \\
+  Practicumdag 1 (2 uur) & Opbouw, camera-instellingen, volledige waterreeks & \\
+  Practicumdag 2 (2 uur) & Herhaling water (reproduceerbaarheid), water-ethanolmengsels & data compleet (zacht) \\
   Week 3.2--3.3 & Analyse, herhaalmetingen, draft verslag & draft voor peer feedback (hard) \\
   Week 3.4 & Verslag afronden & vr 22:00 (hard) \\
   \hline
