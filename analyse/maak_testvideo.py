@@ -1,4 +1,4 @@
-"""Simulatie: maakt een nep-opname van vallende, trillende waterdruppels volgens
+"""Simulatie: maakt een nep-opname van vallende, trillende druppels volgens
 het Rayleigh-model, om de analyseketen te testen vóór de echte meting.
 
     python maak_testvideo.py --pipet A --massa-mg 34 --fps 1000 --uit testdata/
@@ -16,12 +16,13 @@ SIGMA, RHO, G = 0.0727, 998.0, 9.81
 
 
 def maak(pipet, massa_mg, fps, uit, C=np.sqrt(8) / (2 * np.pi), n_druppels=3,
-         px_per_mm=20, eps0=0.08, ruis=4.0, seed=0, hoogte=1600):
+         px_per_mm=20, eps0=0.08, ruis=4.0, seed=0, hoogte=1600, sigma=SIGMA, rho=RHO, nu=1.0e-6):
+    """sigma (N/m), rho (kg/m3) en nu (m2/s) van de vloeistof; standaard water."""
     rng = np.random.default_rng(seed)
     M = massa_mg * 1e-6
-    R = (3 * M / (4 * np.pi * RHO)) ** (1 / 3)
-    f2 = C * np.sqrt(4 * np.pi * SIGMA / (3 * M))
-    tau = R**2 / (5 * 1.0e-6)
+    R = (3 * M / (4 * np.pi * rho)) ** (1 / 3)
+    f2 = C * np.sqrt(4 * np.pi * sigma / (3 * M))
+    tau = R**2 / (5 * nu)
     breedte = 400
     tip_y = 80                                  # onderkant pipet (px)
     os.makedirs(uit, exist_ok=True)

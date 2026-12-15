@@ -13,7 +13,7 @@
 \usepackage[hidelinks]{hyperref}
 
 % SCHETS: alle lopende tekst hieronder is een eerste opzet om zelf te verbeteren.
-\newcommand{\titel}{De trillende druppel: toetsing van de Rayleigh-frequentie aan vallende waterdruppels}
+\newcommand{\titel}{De trillende druppel: toetsing van Rayleighs formule en aannames bij vallende druppels}
 \newcommand{\auteurs}{Thijs Spaargaren, Ryan Wang, David Palensky}
 
 \begin{document}
@@ -31,23 +31,23 @@
 % waarom je dat gaat onderzoeken en welke resultaten je verwacht te vinden
 % (onderwerp, aanpak en verwacht resultaat).
 
-Een vallende waterdruppel is niet bolvormig: direct na het loskomen van een pipet
-trilt hij afwisselend tussen een afgeplatte en een uitgerekte vorm. Lord Rayleigh
-leidde in 1879 af dat de frequentie van deze grondtrilling ($l=2$) alleen afhangt van
-de oppervlaktespanning $\sigma$ en de massa $M$ van de druppel:
-$f_2 = C\sqrt{4\pi\sigma/(3M)}$ met $C=\sqrt{8}/(2\pi)\approx 0{,}450$
-\cite{rayleigh1879,lamb1932}. In dit onderzoek toetsen wij deze voorspelling voor
-millimeterdruppels water. We laten druppels van verschillende grootte uit pipetten
-met verschillende punten vallen, filmen ze met een hogesnelheidscamera en bepalen de
-trillingsfrequentie uit de vervorming van het silhouet. De massa per druppel bepalen
-we door een groot aantal druppels te wegen. Uit een log-log-fit van $f_2$ tegen $M$
-toetsen we eerst of de frequentie schaalt als $M^{-1/2}$, zoals dimensieanalyse
-voorspelt. Daarna bepalen we met de literatuurwaarde van $\sigma$ de constante $C$ en
-vergelijken die met Rayleighs waarde. Met water-ethanolmengsels, die een lagere $\sigma$ hebben, toetsen we
-of de frequentie schaalt als $\sigma^{1/2}$. We verwachten exponenten van $-0{,}5$ en $0{,}5$ en een
-waarde van $C$ die binnen ongeveer 1\,\% met $0{,}450$ overeenkomt. Afwijkingen bij
-de grootste of kleinste druppels zouden wijzen op effecten die het model niet bevat,
-zoals niet-lineariteit bij grote amplitude of luchtweerstand \cite{becker1991}.
+Een vallende druppel is niet bolvormig: direct na het loskomen van een pipet trilt hij
+tussen een afgeplatte en een uitgerekte vorm. Lord Rayleigh leidde in 1879 af dat de
+frequentie van deze grondtrilling alleen afhangt van de oppervlaktespanning $\sigma$ en de
+massa $M$: $f_2 = C\sqrt{4\pi\sigma/(3M)}$ met $C=\sqrt{8}/(2\pi)\approx 0{,}450$
+\cite{rayleigh1879,lamb1932}. Daardoor kan een trillende druppel dienen als
+tensiometer zonder contact, maar alleen als de formule en de aannames erachter opgaan.
+Wij toetsen beide voor druppels die uit een pipet vallen. Met een hogesnelheidscamera
+bepalen we de frequentie uit de vervorming van het silhouet; de massa per druppel volgt
+uit wegen. Met waterdruppels van verschillende grootte toetsen we of $f_2$ schaalt als
+$M^{-1/2}$ en bepalen we $C$; met water-ethanolmengsels toetsen we of $f_2$ schaalt als
+$\sigma^{1/2}$. Daarnaast controleren we de aannames: kleine amplitude, geen invloed van
+viscositeit (met water-glycerol), een bolvormige rusttoestand (filmen op twee hoogtes)
+en een constante $\sigma$ (variëren van de druppelsnelheid, verkennend ook met zeep).
+Aannames waarvan het effect onder onze meetnauwkeurigheid ligt, schatten we af. We
+verwachten exponenten van $-0{,}5$ en $0{,}5$ en een $C$ die binnen ongeveer 1\,\% met
+$0{,}450$ overeenkomt, en voor zeepoplossingen een $\sigma$ die afhangt van de leeftijd
+van het oppervlak.
 
 
 %-------------------------------------------------------------------------
@@ -62,11 +62,11 @@ zoals niet-lineariteit bij grote amplitude of luchtweerstand \cite{becker1991}.
 Een vrije druppel trilt als een veer waarvan de oppervlaktespanning de veerconstante
 is: alleen $\sigma$ en de massa bepalen de frequentie. Daarom is een trillende druppel
 een contactloze tensiometer, waarmee bijvoorbeeld zwevende gesmolten metalen worden
-gemeten \cite{staat2017,lohofer2020}. Dat werkt alleen als de formule van Rayleigh klopt. Bij een waterdruppel die van een naald valt, past de
-periode bij de grondmode \cite{zhang2020}, en wij toetsen dit systematisch over een bereik
-aan druppelgroottes. Onze onderzoeksvraag is: \emph{beschrijft de
-Rayleigh-formule de trillingsfrequentie van vallende druppels?} Concreet: schaalt $f_2$
-(1) als $M^{-1/2}$ en (2) als $\sigma^{1/2}$, en (3) is $C$ gelijk aan $\sqrt{8}/(2\pi)$?
+gemeten \cite{lohofer2020}. Dat werkt alleen als de formule van Rayleigh klopt
+én zijn aannames gelden. Onze
+onderzoeksvraag is: \emph{beschrijft de Rayleigh-formule de trillingsfrequentie van
+vallende druppels, en gelden zijn aannames?} Concreet: schaalt $f_2$ (1) als $M^{-1/2}$ en
+(2) als $\sigma^{1/2}$, en (3) is $C$ gelijk aan $\sqrt{8}/(2\pi)$?
 
 \subsection*{Theorie}
 
@@ -80,10 +80,11 @@ Met $M=\tfrac43\pi R^3\rho$ en $f=\omega/2\pi$ volgt voor de grondmode
   f_2 = C\sqrt{\frac{4\pi\sigma}{3M}}, \qquad C=\frac{\sqrt 8}{2\pi}\approx 0{,}450 .
   \label{eq:f2}
 \end{equation}
-Rayleigh gaf deze massavorm zelf al (zijn vergelijking~10) \cite{rayleigh1879}. Dimensieanalyse legt de vorm $f\propto\sqrt{\sigma/M}$ vast; alleen de afleiding
-levert de waarde van $C$. Voor water ($\sigma\approx 0{,}072$\,N/m) en een straal van 2\,mm verwachten we
-$f_2\approx 43$\,Hz. Boven een amplitude van ongeveer 10\,\% van de straal hangt de
-frequentie licht van de amplitude af \cite{becker1991}.
+Dimensieanalyse legt de vorm $f\propto\sqrt{\sigma/M}$ vast; alleen de afleiding
+levert $C$. Voor water en een straal van 2\,mm is $f_2\approx 43$\,Hz. De afleiding
+neemt aan: (a) een kleine amplitude (boven ongeveer 10\,\% hangt $f$ van de amplitude af
+\cite{becker1991}), (b) geen viscositeit, (c) een bolvormige rusttoestand, (d) een
+constante $\sigma$ en (e) een verwaarloosbare buitenstof.
 
 \subsection*{Opstelling en meetmethode}
 
@@ -96,23 +97,29 @@ gedemineraliseerd water en gespoeld glaswerk. Temperatuur en een referentiepipet
 eind van elke sessie.
 
 \subsection*{Meetplan}
-Twee middagen van twee uur. Dag 1: opbouw en camera-instellingen (circa
-45 minuten), daarna de volledige waterreeks. Dag 2: een deel van de waterreeks
-herhalen met vers water (reproduceerbaarheid), daarna voor deelvraag~2
-water-ethanolmengsels (5, 10 en 20 massaprocent, afgewogen; $\sigma$ daalt van 72 tot circa 38\,mN/m \cite{vazquez1995}) met drie of vier pipetten, vers gemaakt en afgedekt.
+Twee middagen van vier uur, van schone naar vervuilende vloeistoffen.
+Dag 1 (water): opbouw (45 min), 8--10 pipetten, daarna één pipet op 30\,cm hoogte en één
+bij drie druppelsnelheden.
+Dag 2: herhaling met vers water, dan water-ethanol (5, 10, 20 en 40 massaprocent,
+afgewogen; $\sigma$ van 72 tot circa 30\,mN/m \cite{vazquez1995}) met drie of vier
+pipetten per mengsel, zodat $M$ en $\sigma$ niet samen variëren; daarna water-glycerol
+(zesvoudige viscositeit) en tot slot verkennend een zeepoplossing bij
+drie druppelsnelheden, op apart glaswerk. Bij tijdgebrek vervallen eerst zeep en glycerol.
 
 \subsection*{Data-analyse}
 
-Per beeld geeft een ellipsfit (OpenCV) aan het silhouet de asverhouding.
-Aan dit signaal fitten we een gedempte cosinus,
-$A_0 e^{-t/\tau}\cos(2\pi f t+\varphi)+c$, vanaf de tweede periode (niet-lineair begin). Per pipet middelen we $f_2$ (met standaardfout). Een spectrum (FFT) bevestigt mode $l=2$. We fitten $\log f_2$ tegen $\log M$ (verwachte helling $-0{,}5$) en vergelijking~\eqref{eq:f2} gewogen
-door de oorsprong met $C$ als enige parameter, met $\sigma$ uit de literatuur bij de
-gemeten temperatuur. De onzekerheid in $\sigma$
-nemen we na de fit mee als systematische fout. Voor deelvraag~2 fitten we $\log(f_2\sqrt M)$ tegen
-$\log\sigma$ over water en mengsels (verwachte helling $0{,}5$). Ook toetsen we of $f_2$ verschuift tussen begin en eind van de
-trilling (niet-lineariteit \cite{becker1991}) en of een tweede spectrale piek op
-$1{,}94\,f_2$ ligt, zoals vergelijking~(1) voor $l=3$ voorspelt.
-Op synthetische video's vindt de analyse de ingevoerde $C$ terug.
+Per beeld geeft een ellipsfit (OpenCV) aan het silhouet de asverhouding. Daaraan fitten
+we $A_0 e^{-t/\tau}\cos(2\pi f t+\varphi)+c$ vanaf de tweede periode; per pipet middelen
+we $f_2$. Voor (1) en (2) fitten we $\ln f_2 = a + n\ln M + m\ln\sigma$ over water en
+ethanol (verwacht $n=-0{,}5$, $m=0{,}5$), met $\sigma$ uit de literatuur bij de gemeten
+temperatuur; voor (3) fitten we vergelijking~\eqref{eq:f2} gewogen door de oorsprong aan
+de waterreeks, met de onzekerheid in $\sigma$ als systematische fout. Strijdig betekent
+een verschil groter dan twee keer de onzekerheid. De aannames toetsen we zo: (a) $f_2$
+vroeg tegen laat in de trilling, en een spectrum (FFT) bevestigt $l=2$; (b) $\tau$
+tegen Lamb, $\tau=R^2/(5\nu)$ \cite{lamb1932}, en $C$ tegen het Ohnesorge-getal; (c) $f_2$
+op twee hoogtes; (d) $\sigma_\text{eff}=3Mf_2^2/(4\pi C^2)$ tegen de tijd tussen
+druppels; (e) schatten we af: lucht verschuift $f_2$ circa 0{,}04\,\%, onder onze
+resolutie. Op synthetische video's vindt de analyse alle ingevoerde waarden terug.
 
 \subsection*{Proof of concept}
 
@@ -131,8 +138,9 @@ Een eerste proefopname van \ldots\ laat zien dat \ldots
   \hline
   Week 2.4 & Brainstorm, proefmetingen, literatuur, analysescript & \\
   Week 3.1 & Onderzoeksvoorstel schrijven & 20 december (hard) \\
-  Practicumdag 1 (2 uur) & Opbouw, camera-instellingen, volledige waterreeks & \\
-  Practicumdag 2 (2 uur) & Herhaling water (reproduceerbaarheid), water-ethanolmengsels & data compleet (zacht) \\
+  Practicumdag 1 (4 uur) & Opbouw, waterreeks, tweede hoogte, druppelsnelheid, eerste analyse & \\
+  Tussen de dagen & Waterdata analyseren, meetplan dag 2 bijstellen & \\
+  Practicumdag 2 (4 uur) & Herhaling water, ethanol, glycerol, zeep (verkennend) & data compleet (zacht) \\
   Week 3.2--3.3 & Analyse, herhaalmetingen, draft verslag & draft voor peer feedback (hard) \\
   Week 3.4 & Verslag afronden & vrijdag v\'o\'or week 5 (hard) \\
   \hline
@@ -150,8 +158,10 @@ kortsluiting of schade geven; we houden elektrische apparatuur buiten de valbaan
 vangen druppels op in een bak en dweilen gemorst water direct op (ook tegen
 uitglijden). Glazen pipetten kunnen breken; we werken voorzichtig en ruimen
 glasscherven met stoffer en blik op. Felle verlichting kijken we niet direct in, en
-een lamp die warm wordt raken we alleen aan de behuizing aan. Mochten we als
-mengsels ethanol gebruiken, dan houden we die weg van hete lampen en open vuur.
+een lamp die warm wordt raken we alleen aan de behuizing aan. Ethanol is brandbaar;
+we houden de mengsels klein, afgedekt en weg van hete lampen. Glycerol en zeep maken de
+vloer glad: direct opnemen. Zeep meten we als laatste op apart glaswerk, omdat een spoor
+ervan de waterreeks bederft.
 
 
 %-------------------------------------------------------------------------

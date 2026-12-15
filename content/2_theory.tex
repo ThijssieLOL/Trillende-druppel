@@ -32,20 +32,54 @@ met de eenheid s$^{-1}$ is; alleen de afleiding levert de waarde van $C$. Dat ma
 mogelijk om de schaling (de exponent van $M$) en de constante $C$ apart te toetsen. In
 deze vorm hoeven de dichtheid en de straal niet bekend te zijn.
 
-\subsection{Demping en niet-lineariteit}
-Door de viscositeit dempt de trilling uit, met voor kleine viscositeit een
-dempingstijd \cite{lamb1932}
+\subsection{\label{sec:aannames}Aannames en hun grenzen}
+De afleiding van vgl.~\eqref{eq:rayleigh} rust op vijf aannames. Per aanname geven we
+hoe groot het effect is als hij niet precies geldt; dat bepaalt of we hem kunnen
+toetsen (sectie~\ref{sec:methode}).
+
+\paragraph{(a) Kleine amplitude.} Vgl.~\eqref{eq:rayleigh} is een lineaire benadering.
+Boven een amplitude van ongeveer 10\,\% van de straal hangt de frequentie van de
+amplitude af en wisselen modes energie uit \cite{becker1991}. Vlak na het loskomen is de
+amplitude het grootst; als dit effect meespeelt, verschuift $f_2$ tijdens de trilling.
+
+\paragraph{(b) Geen viscositeit.} Door de viscositeit dempt de trilling uit, met voor
+kleine viscositeit een dempingstijd \cite{lamb1932}
 \begin{equation}
   \tau_l = \frac{R^2}{(l-1)(2l+1)\,\nu},
   \label{eq:lamb}
 \end{equation}
 met $\nu$ de kinematische viscositeit. Voor een waterdruppel van 2\,mm straal is
-$\tau_2 \approx 0{,}8$\,s, veel langer dan de periode van ongeveer 23\,ms; de demping
-verandert de frequentie daardoor nauwelijks. Vergelijking~\eqref{eq:rayleigh} geldt
-voor kleine amplitudes. Boven ongeveer 10\,\% van de straal hangt de frequentie van de
-amplitude af en wisselen modes energie uit \cite{becker1991}.
+$\tau_2 \approx 0{,}8$\,s, veel langer dan de periode van ongeveer 23\,ms. De maat voor
+het belang van viscositeit is het Ohnesorge-getal $\mathrm{Oh} = \mu/\sqrt{\rho\sigma R}$;
+vgl.~\eqref{eq:rayleigh} geldt in de limiet $\mathrm{Oh}\to 0$. Voor onze druppels is
+$\mathrm{Oh} < 0{,}02$. In een gedempte oscillator verschuift de frequentie relatief met
+ongeveer $1/(2\omega^2\tau^2)$, voor onze vloeistoffen hooguit $10^{-3}$\,\%. Viscositeit
+zou dus de demping moeten veranderen, maar niet de frequentie.
 
-\subsection{Oppervlaktespanning van water}
+\paragraph{(c) Bolvormige rusttoestand.} Een vallende druppel is in vrije val en voelt
+zelf geen zwaartekracht; alleen de luchtweerstand kan hem vervormen. De maat daarvoor is
+het Weber-getal $\mathrm{We} = \rho_\mathrm{lucht} v^2 R/\sigma$: ongeveer 0,03 in de
+eerste 10\,cm van de val en 0,2 op 30\,cm. Is de rusttoestand vervormd, dan hangt $f_2$
+af van de valhoogte.
+
+\paragraph{(d) Constante oppervlaktespanning.} Rayleigh neemt $\sigma$ als vaste
+materiaalconstante. Voor zuiver water klopt dat. In een oplossing met oppervlakteactieve
+stoffen (zeep) moeten de moleculen eerst naar een vers oppervlak diffunderen; $\sigma$
+daalt dan in milliseconden tot seconden van ongeveer die van water naar de
+evenwichtswaarde. De druppel meet dan de oppervlaktespanning op het moment van trillen,
+die afhangt van de leeftijd van het oppervlak en dus van de druppelsnelheid.
+
+\paragraph{(e) Verwaarloosbare buitenstof.} Voor een druppel met dichtheid $\rho_i$ in
+een stof met dichtheid $\rho_o$ wordt vgl.~\eqref{eq:rayleigh} \cite{lamb1932}
+\begin{equation}
+  \omega_l^2 = \frac{l(l-1)(l+1)(l+2)\,\sigma}{R^3\,[(l+1)\rho_i + l\rho_o]},
+\end{equation}
+wat voor $\rho_o = 0$ terugvalt op vgl.~\eqref{eq:rayleigh}. Voor lucht verlaagt dat $f_2$ met
+ongeveer $\rho_o/(3\rho_i) \approx 0{,}04$\,\%, ver onder onze meetnauwkeurigheid; deze
+aanname toetsen we niet, maar schatten we af. Hetzelfde geldt voor de onsamendrukbaarheid
+van de vloeistof.
+
+\subsection{Oppervlaktespanning}
 De oppervlaktespanning van zuiver water hangt af van de temperatuur volgens
 \cite{iapws2014}
 \begin{equation}
@@ -53,4 +87,6 @@ De oppervlaktespanning van zuiver water hangt af van de temperatuur volgens
   \label{eq:iapws}
 \end{equation}
 met $B = 235{,}8$\,mN/m, $b = 0{,}625$, $\mu = 1{,}256$ en $T_c = 647{,}096$\,K. Bij
-20\,\textdegree C geeft dit $\sigma = 72{,}74$\,mN/m.
+20\,\textdegree C geeft dit $\sigma = 72{,}74$\,mN/m. Voor water-ethanolmengsels nemen
+we tabelwaarden bij de gemeten temperatuur \cite{vazquez1995}; $\sigma$ daalt van
+72\,mN/m (water) tot ongeveer 30\,mN/m bij 40 massaprocent ethanol.

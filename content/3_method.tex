@@ -2,7 +2,7 @@
 \section{\label{sec:methode}Methode}
 
 \subsection{Opstelling}
-Waterdruppels vallen uit \ldots\ pipetten en injectienaalden met verschillende punt
+Druppels vallen uit \ldots\ pipetten en injectienaalden met verschillende punt
 (binnendiameter \ldots--\ldots\,mm). Een hogesnelheidscamera (\ldots, \ldots\,fps,
 belichtingstijd \ldots) filmt de eerste \ldots\,cm van de val tegen een egale
 achtergrondverlichting, zodat de druppel als donker silhouet verschijnt
@@ -15,11 +15,20 @@ vervuiling de oppervlaktespanning met procenten kan verlagen.
 Per pipet stellen we een vaste, lage druppelsnelheid in en filmen we 20--30 druppels.
 Daarna vangen we bij dezelfde druppelsnelheid twee keer 50 druppels op in een
 getarreerd bekertje; de massa per druppel is de gemeten massa gedeeld door het aantal.
-De watertemperatuur noteren we aan het begin en eind van elke sessie, en een
-referentiepipet filmen we aan het begin en eind als controle op vervuiling. Op de
-tweede meetdag herhalen we een deel van de waterreeks met vers water en meten we
-water-ethanolmengsels van 5, 10 en 20 massaprocent, afgewogen en afgedekt tegen
-verdamping.
+De temperatuur noteren we aan het begin en eind van elke sessie, en een referentiepipet
+filmen we aan het begin en eind als controle op vervuiling. We meten op twee dagen van
+vier uur, van schone naar vervuilende vloeistoffen.
+
+Dag 1 (water): de hoofdreeks met \ldots\ pipetten, voor deelvragen (1) en (3). Voor
+aanname (c) filmen we één pipet ook op 30\,cm onder de punt; voor aanname (d) filmen en
+wegen we één pipet bij drie druppelsnelheden (tijd tussen druppels \ldots--\ldots\,s).
+Dag 2: een deel van de waterreeks met vers water (reproduceerbaarheid), daarna
+water-ethanolmengsels van 5, 10, 20 en 40 massaprocent voor deelvraag (2), afgewogen en
+afgedekt tegen verdamping. Per mengsel gebruiken we drie of vier pipetten, zodat $M$
+en $\sigma$ niet samen variëren: bij dezelfde pipet geeft een lagere $\sigma$ ook een
+lichtere druppel. Voor aanname (b) meten we water-glycerol (\ldots\ massaprocent), met
+een viscositeit van ongeveer zes keer die van water. Tot slot meten we verkennend een
+zeepoplossing (\ldots) bij drie druppelsnelheden, met apart glaswerk.
 
 \subsection{Data-analyse}
 Per videobeeld zetten we een drempel op de grijswaarden (methode van Otsu) en zoeken
@@ -40,12 +49,25 @@ De startwaarde van $f_2$ komt uit het spectrum; met hetzelfde spectrum controler
 dat de hoofdpiek bij $l = 2$ hoort. Per pipet nemen we het gemiddelde van $f_2$ met de
 standaardfout als onzekerheid.
 
-De schaling toetsen we met een gewogen lineaire fit van $\ln f_2 = a + n\ln M$
-(theorie: $n = -1/2$). Daarna fitten we vgl.~\eqref{eq:f2} gewogen door de oorsprong
+De schaling toetsen we met een gewogen lineaire fit van $\ln f_2 = a + n\ln M$ aan de
+waterreeks (theorie: $n = -1/2$). Daarna fitten we vgl.~\eqref{eq:f2} gewogen door de oorsprong
 met $C$ als enige parameter, met $\sigma$ uit vgl.~\eqref{eq:iapws} bij de gemeten
 temperatuur. De onzekerheid in $\sigma$ (temperatuur en 0,5\,\% voor de zuiverheid)
 is voor alle punten gelijk; die tellen we daarom na de fit op als systematische
 onzekerheid, $u_{\mathrm{sys}}(C) = \tfrac12 C\,u(\sigma)/\sigma$. We noemen een
 gemeten waarde strijdig met de theorie als het verschil groter is dan twee keer de
-onzekerheid. De volledige analyse is getest op gesimuleerde video's met een bekende
-$C$ (appendix~\ref{app:simulatie}).
+onzekerheid. Voor deelvraag (2) fitten we
+$\ln f_2 = a + n\ln M + m\ln\sigma$ aan water en de ethanolmengsels samen (theorie:
+$m = 1/2$), met de onzekerheid in $\sigma$ per vloeistof via de effectieve variantie.
+In een figuur zetten we $f_2\sqrt M$ uit tegen $\sigma$: volgens vgl.~\eqref{eq:f2} valt
+de massa daarin weg.
+
+De aannames toetsen we als volgt. (a): $f_2$ uit de eerste en de tweede helft van elke
+trilling vergeleken. (b): de gemeten $\tau$ tegen vgl.~\eqref{eq:lamb}, en $C$ per groep
+tegen $\mathrm{Oh}$, over water, ethanol en glycerol. (c): $f_2$ van dezelfde pipet op
+twee hoogtes. (d): een effectieve oppervlaktespanning
+$\sigma_\mathrm{eff} = 3Mf_2^2/(4\pi C^2)$, met $C$ uit de waterfit, tegen de tijd tussen
+druppels, voor water en zeep. (e) schatten we af (sectie~\ref{sec:aannames}).
+
+De volledige analyse is getest op gesimuleerde video's met een bekende
+$C$, $n$ en $m$ (appendix~\ref{app:simulatie}).

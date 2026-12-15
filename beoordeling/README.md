@@ -22,7 +22,7 @@ Handleiding: onderzoeksvoorstel 20 %, kwaliteit onderzoek 40 %, kwaliteit versla
 |---|---|---|---|
 | Abstract (samenvatting) | 3 | informatief, alle benodigde info, zelfstandig leesbaar, bondig, helder | [x] schets staat |
 | Achtergrond van het onderwerp | 5 | context perfect uitgelegd: wat is de "silver bullet" en hoe leidt die tot het doel; niet alleen generieke tekst | [x] herschreven: druppel als contactloze tensiometer → werkt alleen als Rayleigh klopt → toets |
-| Doel en onderzoeksvraag | 5 | doel duidelijk, onderzoeksvraag helder, goed geformuleerd en beantwoordbaar | [x] drie deelvragen: n, σ-exponent, C |
+| Doel en onderzoeksvraag | 5 | doel duidelijk, onderzoeksvraag helder, goed geformuleerd en beantwoordbaar | [x] drie deelvragen (n, σ-exponent, C) + per aanname van Rayleigh een controle |
 | Haalbaarheid | 5 | uit ontwerp en tijdlijn volgt dat het haalbaar is; tijdpad gekoppeld aan de onderzoeksvragen; methode uitgewerkt | [x] meetplan twee middagen, [ ] proof of concept |
 
 Daarnaast uit de handleiding: alle onderdelen van het template ingevuld, samenvatting ≤ 300 woorden, beschrijving ≤ 750 woorden **inclusief referenties en bijschriften** (nu ~740 in de PDF geteld), geen boekwerk.
@@ -56,10 +56,11 @@ Let op: het labjournaal heeft in deze rubric **geen eigen criterium** (anders da
 - [ ] Eén artikel per groep
 
 ## Checklist verslag (stand nu)
-- [x] Titel: "De trillende druppel: toetsing van de Rayleigh-frequentie aan vallende waterdruppels" (10 woorden)
+- [x] Titel: "De trillende druppel: toetsing van Rayleighs formule en aannames bij vallende druppels" (12 woorden)
 - [ ] Eerste twee zinnen van de inleiding: aanscherpen zodat ze direct de richting aangeven
-- [ ] Inleiding: het *waarom* (relevantie) explicieter, en de **variabelen** expliciet noemen (onafhankelijk M; afhankelijk f₂; gecontroleerd σ via T en zuiverheid)
-- [x] Theorie: Rayleigh, massavorm, dimensieanalyse, demping, niet-lineariteit, σ(T)
+- [x] Inleiding: waarom (druppel als tensiometer) en de variabelen staan erin (onafhankelijk M en σ; afhankelijk f₂)
+- [x] Theorie: Rayleigh, massavorm, dimensieanalyse, σ(T), en de aannames (a)–(e) met hun grenzen
+- [ ] Lengte: de theorie is gegroeid; controleren dat alles in **5 pagina's** past zodra de figuren erin staan
 - [ ] Methode: cameragegevens, pipetdiameters en weegschaal invullen; keuzes onderbouwen (waarom deze fps, waarom 20–30 druppels, waarom vanaf de 2e periode fitten)
 - [ ] Resultaten: figuren met fitlijn en onzekerheden, in de tekst geïntroduceerd vóór de figuur; foutenanalyse; significante cijfers en eenheden
 - [ ] Conclusie: vraag herhalen en beantwoorden, onderbouwd, met verbetervoorstel; geen nieuwe informatie

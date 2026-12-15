@@ -1,0 +1,8 @@
+vloeistof,sigma_mN_m,u_sigma_mN_m,rho_kg_m3,mu_mPa_s,bron
+water,,,998.2,1.002,"sigma: IAPWS 1994 bij gemeten T (code); rho en mu bij 20 C"
+E05,56.4,,989.0,1.23,"VOORLOPIG: Langmuir 34 (2018) 5163, tabel 1 (doi 10.1021/acs.langmuir.7b03355); vervangen door Vazquez 1995 bij gemeten T"
+E10,48.1,,981.9,1.50,"VOORLOPIG: idem"
+E20,38.0,,968.7,2.14,"VOORLOPIG: idem"
+E40,30.2,,935.3,2.85,"VOORLOPIG: idem"
+G50,,,,,"invullen: water-glycerol 50 massaprocent, waarden bij gemeten T met bron"
+zeep,,,,,"sigma onbekend (dat meten we juist); rho en mu ongeveer als water"
