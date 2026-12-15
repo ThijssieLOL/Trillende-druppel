@@ -1,16 +1,51 @@
-\section{\label{sec:level3}Method}
-% your content here
+% SCHETS: eerste opzet; camera-, weegschaal- en pipetgegevens invullen na de meting.
+\section{\label{sec:methode}Methode}
 
-\subsection{Experimental Setup}
-% your content here
-\blindtext[1]
+\subsection{Opstelling}
+Waterdruppels vallen uit \ldots\ pipetten en injectienaalden met verschillende punt
+(binnendiameter \ldots--\ldots\,mm). Een hogesnelheidscamera (\ldots, \ldots\,fps,
+belichtingstijd \ldots) filmt de eerste \ldots\,cm van de val tegen een egale
+achtergrondverlichting, zodat de druppel als donker silhouet verschijnt
+[figuur opstelling]. De massa van de druppels bepalen we met een weegschaal
+(\ldots, resolutie \ldots\,g), de watertemperatuur met een thermometer (\ldots).
+We gebruiken gedemineraliseerd water en met dat water gespoeld glaswerk, omdat
+vervuiling de oppervlaktespanning met procenten kan verlagen.
 
-\subsection{Measurement Procedure}
-% your content here
-\blindtext[1]
+\subsection{Meetprocedure}
+Per pipet stellen we een vaste, lage druppelsnelheid in en filmen we 20--30 druppels.
+Daarna vangen we bij dezelfde druppelsnelheid twee keer 50 druppels op in een
+getarreerd bekertje; de massa per druppel is de gemeten massa gedeeld door het aantal.
+De watertemperatuur noteren we aan het begin en eind van elke sessie, en een
+referentiepipet filmen we aan het begin en eind als controle op vervuiling. Op de
+tweede meetdag herhalen we een deel van de waterreeks met vers water en meten we
+water-ethanolmengsels van 5, 10 en 20 massaprocent, afgewogen en afgedekt tegen
+verdamping.
 
-\subsection{Data Analysis}
-% your content here
-\blindtext[1]
+\subsection{Data-analyse}
+Per videobeeld zetten we een drempel op de grijswaarden (methode van Otsu) en zoeken
+we de omtrek van de druppel. Beelden waarin de druppel de rand van het beeld raakt,
+omdat hij nog aan de pipet hangt of half uit beeld is, laten we weg. Uit de tweede
+momenten $\mu_{20}$ en $\mu_{02}$ van het silhouet volgt de verhouding hoogte/breedte
+$h/b = \sqrt{\mu_{02}/\mu_{20}}$; voor een rechtopstaande ellips is dat precies de
+verhouding van de assen. Voor een vervorming volgens vgl.~\eqref{eq:vorm} met $l = 2$
+is het silhouet bij benadering een ellips, en is $h/b$ dus een directe maat voor
+$\varepsilon$. Aan $h/b$ als functie van de tijd fitten we de oplossing van de gedempte
+oscillator,
+\begin{equation}
+  h/b\,(t) = A\,e^{-t/\tau}\cos(2\pi f_2 t + \varphi) + c,
+  \label{eq:fit}
+\end{equation}
+vanaf de tweede periode na het loskomen, om de niet-lineaire beginfase over te slaan.
+De startwaarde van $f_2$ komt uit het spectrum; met hetzelfde spectrum controleren we
+dat de hoofdpiek bij $l = 2$ hoort. Per pipet nemen we het gemiddelde van $f_2$ met de
+standaardfout als onzekerheid.
 
-
+De schaling toetsen we met een gewogen lineaire fit van $\ln f_2 = a + n\ln M$
+(theorie: $n = -1/2$). Daarna fitten we vgl.~\eqref{eq:f2} gewogen door de oorsprong
+met $C$ als enige parameter, met $\sigma$ uit vgl.~\eqref{eq:iapws} bij de gemeten
+temperatuur. De onzekerheid in $\sigma$ (temperatuur en 0,5\,\% voor de zuiverheid)
+is voor alle punten gelijk; die tellen we daarom na de fit op als systematische
+onzekerheid, $u_{\mathrm{sys}}(C) = \tfrac12 C\,u(\sigma)/\sigma$. We noemen een
+gemeten waarde strijdig met de theorie als het verschil groter is dan twee keer de
+onzekerheid. De volledige analyse is getest op gesimuleerde video's met een bekende
+$C$ (appendix~\ref{app:simulatie}).

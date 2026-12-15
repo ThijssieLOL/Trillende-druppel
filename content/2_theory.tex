@@ -1,3 +1,56 @@
-\section{\label{sec:level2}Theory}
-% your content here
-\blindtext[1]
+% SCHETS: eerste opzet om zelf te verbeteren.
+\section{\label{sec:theorie}Theorie}
+\subsection{Rayleigh-frequentie}
+We beschrijven het oppervlak van een licht vervormde druppel met straal $R$ als
+\begin{equation}
+  r(\theta,t) = R + \varepsilon(t)\,P_l(\cos\theta),
+  \label{eq:vorm}
+\end{equation}
+met $P_l$ een Legendre-polynoom en $\varepsilon \ll R$. Voor een onsamendrukbare,
+wrijvingsloze vloeistof volgt uit de Laplacevergelijking voor de snelheidspotentiaal,
+de kinematische randvoorwaarde, de Bernoulli-vergelijking en de Laplace-druk van het
+gekromde oppervlak een harmonische oscillator voor $\varepsilon$, met
+\cite{rayleigh1879,lamb1932}
+\begin{equation}
+  \omega_l^2 = l(l-1)(l+2)\,\frac{\sigma}{\rho R^3}.
+  \label{eq:rayleigh}
+\end{equation}
+Hierin is $\sigma$ de oppervlaktespanning en $\rho$ de dichtheid. De factor
+$(l-1)(l+2)$ komt uit de extra kromming van de vervorming (de ``veer''), de factor $l$
+uit de hoeveelheid meebewegende vloeistof (de ``massa''). Mode $l=0$ is uitgesloten
+omdat het volume vastligt, en $l=1$ is een verschuiving zonder terugdrijvende kracht.
+De laagste trilling is dus $l=2$: de druppel wisselt tussen plat en langwerpig.
+
+Met $M = \tfrac43\pi R^3\rho$ en $f = \omega/2\pi$ wordt de frequentie van de grondmode
+\begin{equation}
+  f_2 = C\sqrt{\frac{4\pi\sigma}{3M}}, \qquad C = \frac{\sqrt 8}{2\pi} \approx 0{,}450.
+  \label{eq:f2}
+\end{equation}
+Rayleigh gaf deze massavorm zelf al \cite{rayleigh1879}. Dimensieanalyse legt de
+vorm $f \propto \sqrt{\sigma/M}$ vast, omdat dat de enige combinatie van $\sigma$ en $M$
+met de eenheid s$^{-1}$ is; alleen de afleiding levert de waarde van $C$. Dat maakt het
+mogelijk om de schaling (de exponent van $M$) en de constante $C$ apart te toetsen. In
+deze vorm hoeven de dichtheid en de straal niet bekend te zijn.
+
+\subsection{Demping en niet-lineariteit}
+Door de viscositeit dempt de trilling uit, met voor kleine viscositeit een
+dempingstijd \cite{lamb1932}
+\begin{equation}
+  \tau_l = \frac{R^2}{(l-1)(2l+1)\,\nu},
+  \label{eq:lamb}
+\end{equation}
+met $\nu$ de kinematische viscositeit. Voor een waterdruppel van 2\,mm straal is
+$\tau_2 \approx 0{,}8$\,s, veel langer dan de periode van ongeveer 23\,ms; de demping
+verandert de frequentie daardoor nauwelijks. Vergelijking~\eqref{eq:rayleigh} geldt
+voor kleine amplitudes. Boven ongeveer 10\,\% van de straal hangt de frequentie van de
+amplitude af en wisselen modes energie uit \cite{becker1991}.
+
+\subsection{Oppervlaktespanning van water}
+De oppervlaktespanning van zuiver water hangt af van de temperatuur volgens
+\cite{iapws2014}
+\begin{equation}
+  \sigma(T) = B\,\tau_T^{\mu}\,(1 - b\,\tau_T), \qquad \tau_T = 1 - \frac{T}{T_c},
+  \label{eq:iapws}
+\end{equation}
+met $B = 235{,}8$\,mN/m, $b = 0{,}625$, $\mu = 1{,}256$ en $T_c = 647{,}096$\,K. Bij
+20\,\textdegree C geeft dit $\sigma = 72{,}74$\,mN/m.
