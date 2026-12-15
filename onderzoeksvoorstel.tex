@@ -59,13 +59,14 @@ zoals niet-lineariteit bij grote amplitude of luchtweerstand \cite{becker1991}.
 
 \subsection*{Achtergrond en onderzoeksvraag}
 
-Druppeltrillingen worden gebruikt om oppervlaktespanning en viscositeit te meten,
-maar meestal aan microdruppels of zwevende druppels \cite{staat2017}. Bij een
-waterdruppel die van een naald valt, komt de periode overeen met de grondmode uit de
-theorie \cite{zhang2020}. Wij toetsen dit kwantitatief over een bereik aan
-druppelgroottes. Onze onderzoeksvraag is: \emph{beschrijft de Rayleigh-formule de
-trillingsfrequentie van vallende waterdruppels?} Concreet: (1) schaalt $f_2$ als
-$M^{-1/2}$, en (2) is de constante $C$ gelijk aan $\sqrt{8}/(2\pi)$?
+Een vrije druppel trilt als een veer waarvan de oppervlaktespanning de veerconstante
+is: alleen $\sigma$ en de massa bepalen de frequentie. Daarom is een trillende druppel
+een contactloze tensiometer, waarmee bijvoorbeeld zwevende gesmolten metalen worden
+gemeten \cite{staat2017,lohofer2020}. Dat werkt alleen als de formule van Rayleigh klopt. Bij een waterdruppel die van een naald valt, past de
+periode bij de grondmode \cite{zhang2020}, en wij toetsen dit systematisch over een bereik
+aan druppelgroottes. Onze onderzoeksvraag is: \emph{beschrijft de
+Rayleigh-formule de trillingsfrequentie van vallende waterdruppels?} Concreet: (1) schaalt
+$f_2$ als $M^{-1/2}$, en (2) is de constante $C$ gelijk aan $\sqrt{8}/(2\pi)$?
 
 \subsection*{Theorie}
 
@@ -89,20 +90,18 @@ frequentie licht van de amplitude af \cite{becker1991}.
 Druppels vallen uit acht tot tien pipetten en injectienaalden met verschillende
 punt, zodat de straal ruwweg tussen 1 en 3\,mm ligt ($f_2\approx 23$--$120$\,Hz). Een
 hogesnelheidscamera ($\geq 1000$\,fps voor de kleinste druppels) filmt de eerste
-5--10\,cm van de val tegen egaal tegenlicht. Omdat de analyse automatisch is, filmen we per pipet 20--30 druppels.
-Daarna wegen we twee keer 50 druppels bij dezelfde druppelsnelheid. We werken met
-gedemineraliseerd water en gespoeld glaswerk, omdat vervuiling $\sigma$ met
-procenten kan verlagen. Temperatuur en een referentiepipet meten we aan begin en
+5--10\,cm van de val tegen egaal tegenlicht. We filmen per pipet 20--30 druppels.
+Daarna wegen we twee keer 50 druppels bij dezelfde druppelsnelheid. Vervuiling verlaagt $\sigma$ met procenten, dus we gebruiken
+gedemineraliseerd water en gespoeld glaswerk. Temperatuur en een referentiepipet meten we aan begin en
 eind van elke sessie.
 
 \subsection*{Meetplan}
-We hebben twee middagen van twee uur. Dag 1: opbouw en camera-instellingen (circa
+Twee middagen van twee uur. Dag 1: opbouw en camera-instellingen (circa
 45 minuten), daarna de volledige waterreeks. Dag 2: een deel van de waterreeks
 herhalen met vers water (reproduceerbaarheid), daarna als uitbreiding
 water-ethanolmengsels (5, 10 en 20 massaprocent, afgewogen) met drie of vier pipetten. Volgens
 vergelijking~\eqref{eq:f2} hangt $C$ niet van de vloeistof af; met tabelwaarden van
-$\sigma$ toetsen we zo $f_2\propto\sqrt{\sigma}$. Ethanol verdampt, dus we maken de
-mengsels vers en dekken ze af.
+$\sigma$ toetsen we zo $f_2\propto\sqrt{\sigma}$. Mengsels maken we vers en dekken we af (verdamping).
 
 \subsection*{Data-analyse}
 
@@ -110,17 +109,15 @@ Per videobeeld fitten we met OpenCV een ellips aan het silhouet; de asverhouding
 geeft de vervorming in de tijd.
 Aan dit signaal fitten we een gedempte cosinus,
 $A_0 e^{-t/\tau}\cos(2\pi f t+\varphi)+c$, vanaf de tweede periode om het
-niet-lineaire begin over te slaan. Per pipet middelen we $f_2$ en bepalen we de
-standaardfout. Met een spectrum (FFT) en de vorm van de vervorming controleren we
+niet-lineaire begin over te slaan. Per pipet middelen we $f_2$ (met standaardfout). Met een spectrum (FFT) en de vorm van de vervorming controleren we
 dat we de mode $l=2$ meten. Eerst fitten we $\log f_2$ tegen $\log M$ met vrije
 helling $n$ (verwacht $-0{,}5$). Daarna fitten we vergelijking~\eqref{eq:f2} gewogen
 door de oorsprong met $C$ als enige parameter, met $\sigma$ uit de literatuur bij de
 gemeten temperatuur. De onzekerheid in $\sigma$ geldt voor alle punten tegelijk en
-nemen we na de fit mee als systematische fout. Uit dezelfde data toetsen we ook of $f_2$ verschuift tussen begin en eind van de
+nemen we na de fit mee als systematische fout. Ook toetsen we of $f_2$ verschuift tussen begin en eind van de
 trilling (niet-lineariteit \cite{becker1991}) en of een tweede spectrale piek op
 $1{,}94\,f_2$ ligt, zoals vergelijking~(1) voor $l=3$ voorspelt.
-Met synthetische data uit het model testen we vooraf of onze analyse de ingevoerde
-$C$ terugvindt.
+Op synthetische video's vindt de analyse de ingevoerde $C$ terug.
 
 \subsection*{Proof of concept}
 

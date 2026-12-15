@@ -21,11 +21,11 @@ Handleiding: onderzoeksvoorstel 20 %, kwaliteit onderzoek 40 %, kwaliteit versla
 | criterium | pnt | wat "excellent" is | stand |
 |---|---|---|---|
 | Abstract (samenvatting) | 3 | informatief, alle benodigde info, zelfstandig leesbaar, bondig, helder | [x] schets staat |
-| Achtergrond van het onderwerp | 5 | context perfect uitgelegd: wat is de "silver bullet" en hoe leidt die tot het doel; niet alleen generieke tekst | [ ] nog kort: scherper maken *waarom* dit onderwerp en hoe de achtergrond naar de onderzoeksvraag leidt |
+| Achtergrond van het onderwerp | 5 | context perfect uitgelegd: wat is de "silver bullet" en hoe leidt die tot het doel; niet alleen generieke tekst | [x] herschreven: druppel als contactloze tensiometer → werkt alleen als Rayleigh klopt → toets |
 | Doel en onderzoeksvraag | 5 | doel duidelijk, onderzoeksvraag helder, goed geformuleerd en beantwoordbaar | [x] twee deelvragen (n en C) |
 | Haalbaarheid | 5 | uit ontwerp en tijdlijn volgt dat het haalbaar is; tijdpad gekoppeld aan de onderzoeksvragen; methode uitgewerkt | [x] meetplan twee middagen, [ ] proof of concept |
 
-Daarnaast uit de handleiding: alle onderdelen van het template ingevuld, samenvatting ≤ 300 woorden, beschrijving ≤ 750 woorden **inclusief referenties en bijschriften** (nu ~710), geen boekwerk.
+Daarnaast uit de handleiding: alle onderdelen van het template ingevuld, samenvatting ≤ 300 woorden, beschrijving ≤ 750 woorden **inclusief referenties en bijschriften** (nu ~740 in de PDF geteld), geen boekwerk.
 
 ## Rubric: verslag en onderzoek (111 van 129 punten)
 | criterium | pnt | wat "excellent" is |
