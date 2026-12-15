@@ -1,13 +1,13 @@
 # Beoordeling: waar we op worden afgerekend
 
-Samenvatting in eigen woorden van de beoordelingsdocumenten (de originelen staan op
-Brightspace en horen niet in deze openbare repo). Bijhouden tijdens het project: zet
-`[x]` zodra iets klopt.
+Samenvatting in eigen woorden van de beoordelingsdocumenten. De originelen staan op
+Brightspace en horen niet in deze openbare repo. Werk de checklist bij tijdens het
+project: zet `[x]` zodra iets klopt.
 
 Bronnen:
+- **Rubric "Eindproject & Onderzoeksvoorstel"** (TN13015 IP2, 2026/27 Q2, Brightspace): de officiële rubric, **129 punten**.
 - **Handleiding eindproject** (`bronnen/Handleiding_eindproject.md`): deadlines, eisen verslag, cijferopbouw.
-- **Rubric "Bepaling g"** (IP2, 2026/27 Q2, Brightspace): de rubric die we eerder kregen. *Aanname:* het eindverslag wordt op dezelfde punten beoordeeld. Vraag de TA of er een aparte rubric voor het eindproject is.
-- **Peer review criteria** (eerder gebruikt bij IP): criteria voor abstract, resultaten/discussie en conclusie.
+- **Peer review criteria** (eerder bij IP gebruikt): extra punten voor abstract, resultaten en conclusie.
 
 ## Deadlines
 - [ ] **Onderzoeksvoorstel: uiterlijk 20 december** (hoe eerder, hoe sneller feedback). Is ook een **GO / NO GO**: bij NO GO eerst een gesprek met een docent.
@@ -15,67 +15,59 @@ Bronnen:
 - [ ] **Eindverslag: de vrijdag vóór de 5e week** (precieze datum checken)
 
 ## Cijferopbouw (eindproject = 20 % van het practicumcijfer)
-| onderdeel | gewicht |
-|---|---|
-| Onderzoeksvoorstel | 20 % |
-| Kwaliteit onderzoek | 40 % |
-| Kwaliteit verslag | 40 % |
+Handleiding: onderzoeksvoorstel 20 %, kwaliteit onderzoek 40 %, kwaliteit verslag 40 %.
 
-## Onderzoeksvoorstel
-Beoordeeld op (handleiding):
-- [ ] **Volledigheid**: alle onderdelen van het template ingevuld (samenvatting, beschrijving, tijdspad, veiligheid). Nu nog open: *proof of concept*.
-- [ ] **Haalbaarheid** in tijd en uitvoering: realistische, afgebakende planning; hoeveel metingen nodig, welke knelpunten, hoeveel uitlooptijd. → meetplan over twee middagen van 2 uur staat erin.
-- [ ] **Complexiteit** van het onderzoek → twee toetsen (n en C) + controles + ethanoluitbreiding.
-- [ ] **Beschrijving en onderbouwing van de methode**, inclusief hoe de data geanalyseerd wordt (niet alleen "met Python").
-- [ ] Samenvatting ≤ 300 woorden; beschrijving ≤ 750 woorden **inclusief referenties, voetnoten en bijschriften** (nu ~710).
-- [ ] Geen boekwerk.
+## Rubric: onderzoeksvoorstel (18 van 129 punten)
+| criterium | pnt | wat "excellent" is | stand |
+|---|---|---|---|
+| Abstract (samenvatting) | 3 | informatief, alle benodigde info, zelfstandig leesbaar, bondig, helder | [x] schets staat |
+| Achtergrond van het onderwerp | 5 | context perfect uitgelegd: wat is de "silver bullet" en hoe leidt die tot het doel; niet alleen generieke tekst | [ ] nog kort: scherper maken *waarom* dit onderwerp en hoe de achtergrond naar de onderzoeksvraag leidt |
+| Doel en onderzoeksvraag | 5 | doel duidelijk, onderzoeksvraag helder, goed geformuleerd en beantwoordbaar | [x] twee deelvragen (n en C) |
+| Haalbaarheid | 5 | uit ontwerp en tijdlijn volgt dat het haalbaar is; tijdpad gekoppeld aan de onderzoeksvragen; methode uitgewerkt | [x] meetplan twee middagen, [ ] proof of concept |
+
+Daarnaast uit de handleiding: alle onderdelen van het template ingevuld, samenvatting ≤ 300 woorden, beschrijving ≤ 750 woorden **inclusief referenties en bijschriften** (nu ~710), geen boekwerk.
+
+## Rubric: verslag en onderzoek (111 van 129 punten)
+| criterium | pnt | wat "excellent" is |
+|---|---|---|
+| Titel | 5 | **10–12 woorden**, duidelijk, dekt de lading, pakkend |
+| Samenvatting (abstract) | 6 | volgt de structuur van het paper, bondig maar volledig, zelfstandig leesbaar, **max. 250 woorden** |
+| Introducerende zin(nen) | 5 | de **eerste twee zinnen** geven kernachtig de richting van het onderzoek aan |
+| Introductie: beschrijving | 8 | maakt helder en beknopt duidelijk **wat** er onderzocht wordt en **waarom** (relevantie) |
+| Introductie: kwaliteit | 5 | probleem en onderzoeksvraag degelijk geformuleerd, onderzoekbaar, beantwoordbaar en interessant; **identificeert de relevante variabelen** en formuleert de vraag op basis daarvan |
+| Theorie | 9 | volledig, beknopt en helder: genoeg achtergrond om het experiment te begrijpen |
+| Methode: beschrijving | 10 | kort maar volledig (ontwerp, procedure, analyse), zodat **een ander het experiment kan herhalen** |
+| Methode: kwaliteit | 10 | een **eerlijke test**; bereik en interval goed gekozen; metingen **voldoende vaak herhaald**; goede keuze van meetinstrumenten; keuzes wetenschappelijk onderbouwd |
+| Resultaten: beschrijving | 10 | duidelijk gestructureerd; begrippen uit Exp. Meth. uitgelegd; tabellen en grafieken volgens de voorschriften, **in de tekst geïntroduceerd**; lezer gewezen op de uitkomsten; **foutenanalyse aanwezig en correct**; significante cijfers en eenheden |
+| Resultaten: kwaliteit | 6 | optimale datarepresentatie (bijv. met fitlijn), details van het patroon beschreven, fitdetails (onzekerheden) erbij |
+| Conclusie | 8 | zelfstandig leesbaar, helder, correct en onderbouwd; **met een verbetervoorstel** |
+| Aanbevelingen | 6 | onderbouwde aanbevelingen die de **belangrijkste beperkingen** aanpakken; specifiek, op basis van de verkregen inzichten (niet "meer metingen") |
+| Algehele kwaliteit verslag | 10 | weergave van wetenschappelijk onderzoek op 1e-jaarsniveau, alle onderdelen uitgewerkt, niet te wollig en niet te kort |
+| Algehele kwaliteit onderzoek | 10 | binnen de gegeven beperkingen een goed onderzoek, juiste keuzes gemaakt en onderbouwd |
+| **Reflectie gebruik AI** | 3 | een goede reflectie op **verantwoord** gebruik van AI |
+
+Let op: het labjournaal heeft in deze rubric **geen eigen criterium** (anders dan bij "Bepaling g"), maar telt mee via de methode en de kwaliteit van het onderzoek, en de handleiding noemt het "van groot belang".
 
 ## Eisen aan het verslag (handleiding)
 - [x] Gemaakt in het **RevTeX-template**
-- [ ] **Abstract ≤ 250 woorden** (handleiding); de peer-reviewcriteria zeggen **≤ 200**: houd 200 aan
+- [ ] **Abstract ≤ 250 woorden** (rubric en handleiding; de peer-reviewcriteria zeggen ≤ 200)
 - [ ] **Max. 5 pagina's**, inclusief referenties en figuren
-- [ ] **Geen tabellen met (veel) meetwaarden** in het verslag: die staan in het labjournaal
+- [ ] **Geen tabellen met (veel) meetwaarden**: die staan in het labjournaal
 - [ ] Eén artikel per groep
 
-## Rubric verslag + labjournaal (punten van de 100)
-| criterium | punten | wat "excellent" is |
-|---|---|---|
-| Titel | 5 | 10–12 woorden, duidelijk, dekt de lading |
-| Introducerende zin | 10 | sterk, to the point, geeft de richting van het onderzoek aan |
-| Doel | 8 | eenduidig en helder: *wat* er onderzocht wordt én *waarom* |
-| Methode | 7 | helder, volledig, verbonden met het onderzoeksdoel |
-| Resultaat | 10 | volledig, **inclusief antwoord én onzekerheid** |
-| Conclusie | 10 | eenduidig, helder, krachtig |
-| Algeheel | 20 | goed geschreven, kernachtig, **zelfstandig leesbaar** |
-| **Labjournaal** | **30** | goed gestructureerd, genoeg metadata (comments), leesbaar voor anderen en na een jaar nog bruikbaar, analyse volledig en correct; kan dienen als open-access data-appendix |
-
-Stand nu:
+## Checklist verslag (stand nu)
 - [x] Titel: "De trillende druppel: toetsing van de Rayleigh-frequentie aan vallende waterdruppels" (10 woorden)
-- [ ] Introducerende zin: eerste zin van de inleiding en de abstract nog aanscherpen
-- [ ] Doel: het *waarom* expliciet maken (waarom is deze toets interessant?)
-- [ ] Resultaat: n en C altijd met onzekerheid en met de strijdigheidstoets
-- [ ] Labjournaal: elke cel commentaar, duidelijke variabelennamen, ruwe data in arrays, observaties ingevuld. Dit is het zwaarste criterium (30 %)!
+- [ ] Eerste twee zinnen van de inleiding: aanscherpen zodat ze direct de richting aangeven
+- [ ] Inleiding: het *waarom* (relevantie) explicieter, en de **variabelen** expliciet noemen (onafhankelijk M; afhankelijk f₂; gecontroleerd σ via T en zuiverheid)
+- [x] Theorie: Rayleigh, massavorm, dimensieanalyse, demping, niet-lineariteit, σ(T)
+- [ ] Methode: cameragegevens, pipetdiameters en weegschaal invullen; keuzes onderbouwen (waarom deze fps, waarom 20–30 druppels, waarom vanaf de 2e periode fitten)
+- [ ] Resultaten: figuren met fitlijn en onzekerheden, in de tekst geïntroduceerd vóór de figuur; foutenanalyse; significante cijfers en eenheden
+- [ ] Conclusie: vraag herhalen en beantwoorden, onderbouwd, met verbetervoorstel; geen nieuwe informatie
+- [x] Aanbevelingen / vervolgonderzoek: schets staat (viscositeit uit demping, hogere modes); nog koppelen aan de **beperkingen die we echt tegenkomen**
+- [ ] **Reflectie op AI-gebruik** schrijven (3 punten!): waarvoor gebruikt (literatuur zoeken, analysecode, opzet tekst), hoe gecontroleerd (citaten nagelopen in de bronnen, code getest op simulatie), wat zelf gedaan
+- [ ] Max. 5 pagina's controleren in Overleaf
 
-## Peer-reviewcriteria
-**Abstract**
-- [ ] per onderdeel 1–2 zinnen: doel/hoofdvraag, methode, resultaten, conclusie, discussie
-- [ ] geen alinea's, **geen verwijzingen, geen formules**, ≤ 200 woorden
-- [ ] zelfstandig leesbaar
-
-**Resultaten & discussie**
-- [ ] data overtuigend en zorgvuldig geselecteerd; alle resultaten in de hoofdtekst (of verwijzing naar bijlage)
-- [ ] figuren en tabellen volgens wetenschappelijke conventies en zelfstandig leesbaar
-- [ ] **tabellen: bijschrift boven; figuren: bijschrift onder**
-- [ ] naar elke figuur/tabel wordt in de tekst verwezen **vóórdat** hij verschijnt
-
-**Conclusie**
-- [ ] hoofdvraag herhalen en beantwoorden, op een hoger abstractieniveau dan de resultaten
-- [ ] duidelijk gekoppeld aan de onderzoeksvraag uit de inleiding
-- [ ] volgt logisch uit de rest; **geen nieuwe informatie**, beknopt
-- [ ] **vervolgonderzoek** in de conclusie: zowel verbeteringen van het eigen onderzoek als nieuwe vragen
-
-## Wat we hier al mee gedaan hebben
-- Vervolgonderzoek verplaatst van de discussie naar de conclusie, met een plek voor verbeteringen van het eigen onderzoek.
-- Abstract-skelet zonder formules, met de 200-woordengrens als commentaar.
-- Resultatensectie: commentaar dat meetwaardetabellen in het labjournaal horen.
-- Deadline van het voorstel in het tijdspad gezet op 20 december.
+## Peer-reviewcriteria (extra)
+- [ ] Abstract: per onderdeel 1–2 zinnen (doel, methode, resultaten, conclusie, discussie), geen alinea's, **geen verwijzingen en geen formules**, zelfstandig leesbaar
+- [ ] Tabellen: bijschrift **boven**; figuren: bijschrift **onder**; naar elke figuur of tabel wordt verwezen **vóórdat** hij verschijnt
+- [ ] Conclusie op een hoger abstractieniveau dan de resultaten; vervolgonderzoek zowel voor het eigen onderzoek als voor nieuwe vragen
