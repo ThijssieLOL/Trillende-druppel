@@ -1,3 +1,36 @@
 % SCHETS: invullen na de metingen.
 \section{\label{sec:conclusie}Conclusie}
+% Herhaal de onderzoeksvraag en beantwoord die; geen nieuwe informatie, beknopt.
 \ldots
+
+% SCHETS vervolgonderzoek (hoort volgens de peer-reviewcriteria in de conclusie):
+% zowel verbeteringen van het eigen onderzoek als nieuwe vragen.
+\subsection{Vervolgonderzoek}
+\paragraph{Verbeteringen van dit onderzoek.}
+% invullen na de meting: wat zou je zelf anders doen?
+\ldots
+
+\paragraph{Viscositeit uit de demping.}
+In dit onderzoek gebruikten we alleen de frequentie $f_2$. De dempingstijd $\tau$
+fitten we wel mee, maar voor water is hij niet betrouwbaar te bepalen: volgens Lamb
+is $\tau_2 = R^2/(5\nu) \approx 0{,}8$\,s, terwijl een druppel maar ongeveer 0,1\,s in
+beeld is \cite{lamb1932}. Een vervolgonderzoek kan de demping wel meten, met
+water-glycerolmengsels waarin $\tau$ afneemt tot de orde van 0,1\,s, of met een
+zweefopstelling waarin de druppel seconden lang in beeld blijft. Uit
+$\tau_l = R^2/[(l-1)(2l+1)\nu]$ volgt dan de viscositeit, zodat één opname zowel
+$\sigma$ als $\nu$ geeft. Bij sterke demping wijkt de Lamb-formule meer dan 10\,\%
+af; zo'n reeks zou ook de verbeterde formule van Loh\"ofer kunnen toetsen
+\cite{lohofer2020}.
+
+\paragraph{Hogere modes apart meten.}
+Onze analyse brengt het silhouet terug tot één getal, de verhouding hoogte/breedte,
+en meet daarmee vrijwel alleen $l=2$. Door de omtrek per beeld te ontbinden in
+Legendre-polynomen, $r(\theta,t) = R + \sum_l a_l(t)\,P_l(\cos\theta)$, krijg je
+voor elke mode een eigen tijdreeks $a_l(t)$. Dan kun je de frequenties van $l = 2$,
+3 en 4 apart meten en toetsen of ze zich verhouden als
+$\sqrt{l(l-1)(l+2)}$, dus als $1 : 1{,}94 : 3{,}0$ \cite{rayleigh1879}. Dat toetst de
+hele formule, niet alleen de constante voor $l=2$. Bij een vallende waterdruppel zijn
+de hogere modes niet verwaarloosbaar en is er een resonante koppeling tussen $l=2$ en
+$l=4$ \cite{zhang2020}; met de ontbinding kun je ook die energie-uitwisseling volgen.
+Omdat $f_4 \approx 3 f_2$ en de amplitudes van hogere modes klein zijn, vraagt dit een
+hogere framerate en een nauwkeurigere bepaling van de omtrek dan ons experiment.
