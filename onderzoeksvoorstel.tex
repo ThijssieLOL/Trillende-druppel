@@ -108,7 +108,7 @@ filmen we aan begin en eind als controle op vervuiling.
 
 Per videobeeld bepalen we met beeldanalyse (OpenCV) de contour van de druppel en
 fitten we een ellips; de verhouding tussen de assen geeft de vervorming in de tijd.
-Aan dit signaal fitten we een gedempte sinus,
+Aan dit signaal fitten we een gedempte cosinus,
 $A_0 e^{-t/\tau}\cos(2\pi f t+\varphi)+c$, vanaf de tweede periode om het
 niet-lineaire begin over te slaan. Per pipet middelen we $f_2$ en bepalen we de
 standaardfout. Met een spectrum (FFT) en de vorm van de vervorming controleren we
