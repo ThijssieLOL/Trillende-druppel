@@ -37,8 +37,8 @@ frequentie van deze grondtrilling alleen afhangt van de oppervlaktespanning $\si
 massa $M$: $f_2 = C\sqrt{4\pi\sigma/(3M)}$ met $C=\sqrt{8}/(2\pi)\approx 0{,}450$
 \cite{rayleigh1879,lamb1932}. Daardoor kan een trillende druppel dienen als
 tensiometer zonder contact, maar alleen als de formule en de aannames erachter opgaan.
-Wij toetsen beide voor druppels die uit een pipet vallen. Met een hogesnelheidscamera
-bepalen we de frequentie uit de vervorming van het silhouet; de massa per druppel volgt
+Wij toetsen beide voor druppels die uit een pipet vallen. Met een telefoon die 240 beelden
+per seconde filmt, bepalen we de frequentie uit de vervorming van het silhouet; de massa per druppel volgt
 uit wegen. Met waterdruppels van verschillende grootte toetsen we of $f_2$ schaalt als
 $M^{-1/2}$ en bepalen we $C$; met water-ethanolmengsels toetsen we of $f_2$ schaalt als
 $\sigma^{1/2}$. Daarnaast controleren we de aannames: kleine amplitude, geen invloed van
@@ -47,7 +47,8 @@ en een constante $\sigma$ (variëren van de druppelsnelheid, verkennend ook met 
 Aannames waarvan het effect onder onze meetnauwkeurigheid ligt, schatten we af. We
 verwachten exponenten van $-0{,}5$ en $0{,}5$ en een $C$ die binnen ongeveer 1\,\% met
 $0{,}450$ overeenkomt, en voor zeepoplossingen een $\sigma$ die afhangt van de leeftijd
-van het oppervlak.
+van het oppervlak. Een proefmeting gaf al een duidelijk meetbare trilling, met $C$ binnen
+5\,\% van Rayleigh.
 
 
 %-------------------------------------------------------------------------
@@ -61,8 +62,7 @@ van het oppervlak.
 
 Een vrije druppel trilt als een veer waarvan de oppervlaktespanning de veerconstante
 is: alleen $\sigma$ en de massa bepalen de frequentie. Daarom is een trillende druppel
-een contactloze tensiometer, waarmee bijvoorbeeld zwevende gesmolten metalen worden
-gemeten \cite{lohofer2020}. Dat werkt alleen als de formule van Rayleigh klopt
+een contactloze tensiometer, zoals voor zwevende gesmolten metalen \cite{lohofer2020}. Dat werkt alleen als de formule van Rayleigh klopt
 én zijn aannames gelden. Onze
 onderzoeksvraag is: \emph{beschrijft de Rayleigh-formule de trillingsfrequentie van
 vallende druppels, en gelden zijn aannames?} Concreet: schaalt $f_2$ (1) als $M^{-1/2}$ en
@@ -80,28 +80,28 @@ Met $M=\tfrac43\pi R^3\rho$ en $f=\omega/2\pi$ volgt voor de grondmode
   f_2 = C\sqrt{\frac{4\pi\sigma}{3M}}, \qquad C=\frac{\sqrt 8}{2\pi}\approx 0{,}450 .
   \label{eq:f2}
 \end{equation}
-Dimensieanalyse legt de vorm $f\propto\sqrt{\sigma/M}$ vast; alleen de afleiding
-levert $C$. Voor water en een straal van 2\,mm is $f_2\approx 43$\,Hz. De afleiding
-neemt aan: (a) een kleine amplitude (boven ongeveer 10\,\% hangt $f$ van de amplitude af
+Dimensieanalyse legt $f\propto\sqrt{\sigma/M}$ vast; alleen de afleiding levert $C$.
+De afleiding neemt aan: (a) een kleine amplitude (boven ongeveer 10\,\% hangt $f$ van de amplitude af
 \cite{becker1991}), (b) geen viscositeit, (c) een bolvormige rusttoestand, (d) een
 constante $\sigma$ en (e) een verwaarloosbare buitenstof.
 
 \subsection*{Opstelling en meetmethode}
 
-Druppels vallen uit acht tot tien pipetten en injectienaalden met verschillende
-punt, zodat de straal ruwweg tussen 1 en 3\,mm ligt ($f_2\approx 23$--$120$\,Hz). Een
-hogesnelheidscamera ($\geq 1000$\,fps voor de kleinste druppels) filmt de eerste
-5--10\,cm van de val tegen egaal tegenlicht. We filmen per pipet 20--30 druppels.
-Daarna wegen we twee keer 50 druppels bij dezelfde druppelsnelheid. Vervuiling verlaagt $\sigma$ met procenten, dus we gebruiken
-gedemineraliseerd water en gespoeld glaswerk. Temperatuur en een referentiepipet meten we aan begin en
-eind van elke sessie.
+Een telefoon (Google Pixel 9a) filmt in slow motion met 240\,fps de eerste 8\,cm van de
+val, tegen een felle lamp op afstand. Bij
+240\,fps meten we tot $f_2\approx 50$\,Hz, dus pipetpunten van 1,6 tot 8\,mm
+($M\approx 25$--$120$\,mg, $f_2\approx 23$--$50$\,Hz). De tijdas controleren we met de
+100\,Hz-flikkering van de lamp, de schaal met de valversnelling. We filmen per pipet
+20--30 druppels en wegen twee keer 50 druppels bij dezelfde druppelsnelheid. Vervuiling
+verlaagt $\sigma$, dus we gebruiken gedemineraliseerd water, spoelen de punt en raken die
+niet aan. Temperatuur en een referentiepipet meten we elke sessie.
 
 \subsection*{Meetplan}
 Twee middagen van vier uur, van schone naar vervuilende vloeistoffen.
 Dag 1 (water): opbouw (45 min), 8--10 pipetten, daarna één pipet op 30\,cm hoogte en één
 bij drie druppelsnelheden.
-Dag 2: herhaling met vers water, dan water-ethanol (5, 10, 20 en 40 massaprocent,
-afgewogen; $\sigma$ van 72 tot circa 30\,mN/m \cite{vazquez1995}) met drie of vier
+Dag 2: herhaling met vers water, dan water-ethanol (5--40 massaprocent, afgewogen;
+$\sigma$ 72--30\,mN/m \cite{vazquez1995}) met drie of vier
 pipetten per mengsel, zodat $M$ en $\sigma$ niet samen variëren; daarna water-glycerol
 (zesvoudige viscositeit) en tot slot verkennend een zeepoplossing bij
 drie druppelsnelheden, op apart glaswerk. Bij tijdgebrek vervallen eerst zeep en glycerol.
@@ -114,18 +114,26 @@ we $f_2$. Voor (1) en (2) fitten we $\ln f_2 = a + n\ln M + m\ln\sigma$ over wat
 ethanol (verwacht $n=-0{,}5$, $m=0{,}5$), met $\sigma$ uit de literatuur bij de gemeten
 temperatuur; voor (3) fitten we vergelijking~\eqref{eq:f2} gewogen door de oorsprong aan
 de waterreeks, met de onzekerheid in $\sigma$ als systematische fout. Strijdig betekent
-een verschil groter dan twee keer de onzekerheid. De aannames toetsen we zo: (a) $f_2$
+een verschil groter dan $2u$. De aannames toetsen we zo: (a) $f_2$
 vroeg tegen laat in de trilling, en een spectrum (FFT) bevestigt $l=2$; (b) $\tau$
 tegen Lamb, $\tau=R^2/(5\nu)$ \cite{lamb1932}, en $C$ tegen het Ohnesorge-getal; (c) $f_2$
 op twee hoogtes; (d) $\sigma_\text{eff}=3Mf_2^2/(4\pi C^2)$ tegen de tijd tussen
-druppels; (e) schatten we af: lucht verschuift $f_2$ circa 0{,}04\,\%, onder onze
-resolutie. Op synthetische video's vindt de analyse alle ingevoerde waarden terug.
+druppels; (e) schatten we af (circa 0{,}04\,\%).
 
 \subsection*{Proof of concept}
 
-% TODO: invullen na de eerste proefmeting (een stilstaand beeld van een trillende
-% druppel en een eerste plot van de vervorming tegen de tijd met fit).
-Een eerste proefopname van \ldots\ laat zien dat \ldots
+Op 17 december filmden we druppels water uit één naald (figuur~\ref{fig:poc}). Zeven
+druppels gaven $f_2 = 42{,}2 \pm 0{,}5$\,Hz; met 31,5\,mg per druppel (gewogen) is
+$C = 0{,}430 \pm 0{,}006$, 4,5\,\% onder Rayleigh. De tijdas klopt binnen 0,1\,\%. Het
+verschil past bij vervuiling (de punt werd aangeraakt) of de grote amplitude (22\,\%);
+dat onderscheiden we met schone metingen en aanname (a).
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\linewidth]{images/proof_of_concept.pdf}
+  \caption{Proefmeting: asverhouding van drie druppels met fit.}
+  \label{fig:poc}
+\end{figure}
 
 
 %-------------------------------------------------------------------------
