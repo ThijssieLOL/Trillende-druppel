@@ -16,6 +16,7 @@ f₂ = C · √(4πσ / 3M),  met Rayleigh: C = √8 / (2π) ≈ 0,450.
 | [onderzoeksvoorstel.tex](onderzoeksvoorstel.tex) | Onderzoeksvoorstel (LaTeX-versie van het Word-template; in Overleaf via *Menu → Main document* compileren) |
 | [labjournaal/labjournaal_trillende_druppel.ipynb](labjournaal/labjournaal_trillende_druppel.ipynb) | Labjournaal (cursustemplate) |
 | [analyse/](analyse/) | Analysescripts: video → frequentie per druppel → n, m en C met strijdigheidstoets (`eindanalyse.py`, `aannames.py`) en de controles van de aannames; simulatie om de keten te testen (zie [analyse/README.md](analyse/README.md)) |
+| [metingen/benodigdheden.md](metingen/benodigdheden.md) | **Wat we nodig hebben**, inclusief de zes pipetmaten |
 | [metingen/](metingen/README.md) | Wegingen, opnamegroepen en vloeistofeigenschappen (invullen op de meetdag; naamgeving in de README) |
 | [beoordeling/](beoordeling/README.md) | Hoe het project wordt beoordeeld: deadlines, eisen, rubric en checklist |
 | [bronnen/](bronnen/) | Handleiding eindproject, theorie Val met wrijving, template onderzoeksvoorstel |

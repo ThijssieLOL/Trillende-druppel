@@ -1,5 +1,7 @@
 # Metingen
 
+Wat je mee moet nemen en welke pipetmaten: zie [benodigdheden.md](benodigdheden.md).
+
 Drie bestanden, samen met de video's in `data/` de complete ruwe data.
 
 | bestand | wat | wie vult in |
