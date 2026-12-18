@@ -4,6 +4,8 @@ Samenvatting in eigen woorden van de beoordelingsdocumenten. De originelen staan
 Brightspace en horen niet in deze openbare repo. Werk de checklist bij tijdens het
 project: zet `[x]` zodra iets klopt.
 
+**Lees ook [feedback_boltzmann.md](feedback_boltzmann.md): waar de nakijkers bij ons vorige verslag streng op letten (vooral bij grafieken).**
+
 Bronnen:
 - **Rubric "Eindproject & Onderzoeksvoorstel"** (TN13015 IP2, 2026/27 Q2, Brightspace): de officiële rubric, **129 punten**.
 - **Handleiding eindproject** (`bronnen/Handleiding_eindproject.md`): deadlines, eisen verslag, cijferopbouw.

@@ -9,6 +9,7 @@
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
+\usepackage{float}
 \usepackage[numbers]{natbib}
 \usepackage[hidelinks]{hyperref}
 
@@ -75,7 +76,6 @@ Met $M=\tfrac43\pi R^3\rho$ en $f=\omega/2\pi$ volgt voor de grondmode
   f_2 = C\sqrt{\frac{4\pi\sigma}{3M}}, \qquad C=\frac{\sqrt 8}{2\pi}\approx 0{,}450 .
   \label{eq:f2}
 \end{equation}
-Dimensieanalyse legt $f\propto\sqrt{\sigma/M}$ vast; alleen de afleiding levert $C$.
 De afleiding neemt een kleine amplitude aan: boven ongeveer 10\,\% van de straal hangt de
 frequentie van de amplitude af \cite{becker1991}. Verder verwaarloost ze viscositeit en
 de lucht rond de druppel; voor water veranderen die $f_2$ minder dan 0,1\,\%.
@@ -94,8 +94,7 @@ weinig contrast. Omdat vervuiling $\sigma$ verlaagt, maken we de
 pipet schoon met alcoholdoekjes, laten we de alcohol volledig verdampen voor het
 druppelen, en raken we de punt daarna niet meer aan; de eerste druppels laten we
 ongefilmd vallen. Per pipet filmen we 20--30 druppels en wegen we twee keer 50 druppels
-bij dezelfde druppelsnelheid; de massa per druppel is de gemeten massa gedeeld door het
-aantal. De watertemperatuur meten we aan begin en eind van elke sessie, voor $\sigma$
+bij dezelfde druppelsnelheid. De watertemperatuur meten we aan begin en eind van elke sessie, voor $\sigma$
 uit de literatuur \cite{iapws2014}. De tijdas controleren we met de 100\,Hz-flikkering van
 het lichtnet in de lamp.
 
@@ -119,10 +118,12 @@ $C = 0{,}430 \pm 0{,}006$, 4,5\,\% onder Rayleigh. De tijdas klopt binnen 0,1\,\
 verschil past bij vervuiling (de punt werd toen nog aangeraakt) of de grote amplitude
 (22\,\%); dat onderscheiden we met schone metingen en de amplitudecontrole.
 
-\begin{figure}[h]
+\begin{figure}[H]
   \centering
   \includegraphics[width=\linewidth]{images/proof_of_concept.pdf}
-  \caption{Proefmeting: asverhouding van drie druppels met fit.}
+  \caption{Asverhouding $h/b$ van drie waterdruppels uit één naald tegen de tijd $t$ na het
+    loskomen, gefilmd met 240\,fps (punten), met een fit van een gedempte cosinus (lijnen).
+    Links: één druppel, elke 8,3\,ms.}
   \label{fig:poc}
 \end{figure}
 
