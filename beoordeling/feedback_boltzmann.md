@@ -36,8 +36,8 @@ De grafiek was het grootste verlies (−3,5 punten).
   "Spanning over de diode U_D (V)".
 - Onderschrift: **"Onderschrift moet op zichzelf leesbaar zijn, je kan dus niet refereren naar de
   tekst"**. Wij schreven "fit van vergelijking (2)": het model moet in het onderschrift zelf staan.
-- Onderschrift/legenda: **"Wat is de waarde van de fit."** De fitparameters met hun onzekerheid
-  horen in het onderschrift of de legenda.
+- Onderschrift: **"Wat is de waarde van de fit."** Dit stond bij het onderschrift. Het model en de
+  fitparameters met hun onzekerheid horen **in het onderschrift zelf**, niet alleen in de legenda.
 - Plaatsing: "Figuren kan je op de juiste plek laten staan door [H] erachter te zetten"
   (pakket `float`).
 
@@ -71,7 +71,7 @@ De grafiek was het grootste verlies (−3,5 punten).
 - [ ] aslabels alleen symbool en eenheid: `t (ms)`, `h/b (–)`, `M (mg)`, `f_2 (Hz)`
 - [ ] onderschrift zelfstandig leesbaar: wat er staat, hoe gemeten, wat de lijn is (model
       uitschrijven, geen "vgl. (2)")
-- [ ] fitwaarden met onzekerheid in de legenda of het onderschrift
+- [ ] fitmodel en fitwaarden met onzekerheid in het onderschrift (legenda mag ook, maar is niet genoeg)
 - [ ] `[H]` bij elke figuur, en in de tekst naar de figuur verwijzen vóórdat hij verschijnt
 - [ ] decimale komma's in de figuren, consistent met de tekst
 
@@ -93,4 +93,5 @@ De grafiek was het grootste verlies (−3,5 punten).
 
 ## Al toegepast
 - De figuur van de proof of concept in het voorstel heeft nu `t (ms)` en `h/b (–)` als
-  aslabels, de fitwaarden in de legenda, een zelfstandig onderschrift en `[H]`.
+  aslabels, het fitmodel en de fitwaarden met onzekerheid in het onderschrift, een zelfstandig
+  onderschrift en `[H]`.
