@@ -13,7 +13,7 @@
 \usepackage[hidelinks]{hyperref}
 
 % SCHETS: alle lopende tekst hieronder is een eerste opzet om zelf te verbeteren.
-\newcommand{\titel}{De trillende druppel: toetsing van Rayleighs formule en aannames bij vallende druppels}
+\newcommand{\titel}{De trillende druppel: toetsing van de Rayleigh-constante voor vallende waterdruppels}
 \newcommand{\auteurs}{Thijs Spaargaren, Ryan Wang, David Palensky}
 
 \begin{document}
@@ -35,19 +35,14 @@ Een vallende druppel is niet bolvormig: direct na het loskomen van een pipet tri
 tussen een afgeplatte en een uitgerekte vorm. Lord Rayleigh leidde in 1879 af dat de
 frequentie van deze grondtrilling alleen afhangt van de oppervlaktespanning $\sigma$ en de
 massa $M$: $f_2 = C\sqrt{4\pi\sigma/(3M)}$ met $C=\sqrt{8}/(2\pi)\approx 0{,}450$
-\cite{rayleigh1879,lamb1932}. Daardoor kan een trillende druppel dienen als
-tensiometer zonder contact, maar alleen als de formule en de aannames erachter opgaan.
-Wij toetsen beide voor druppels die uit een pipet vallen. Met een telefoon die 240 beelden
-per seconde filmt, bepalen we de frequentie uit de vervorming van het silhouet; de massa per druppel volgt
-uit wegen. Met waterdruppels van verschillende grootte toetsen we of $f_2$ schaalt als
-$M^{-1/2}$ en bepalen we $C$; met water-ethanolmengsels toetsen we of $f_2$ schaalt als
-$\sigma^{1/2}$. Daarnaast controleren we de aannames: kleine amplitude, geen invloed van
-viscositeit (met water-glycerol), een bolvormige rusttoestand (filmen op twee hoogtes)
-en een constante $\sigma$ (variëren van de druppelsnelheid, verkennend ook met zeep).
-Aannames waarvan het effect onder onze meetnauwkeurigheid ligt, schatten we af. We
-verwachten exponenten van $-0{,}5$ en $0{,}5$ en een $C$ die binnen ongeveer 1\,\% met
-$0{,}450$ overeenkomt, en voor zeepoplossingen een $\sigma$ die afhangt van de leeftijd
-van het oppervlak. Een proefmeting gaf al een duidelijk meetbare trilling, met $C$ binnen
+\cite{rayleigh1879,lamb1932}. Daardoor kan een trillende druppel dienen als tensiometer
+zonder contact, maar alleen als de constante $C$ klopt. Wij toetsen de waarde van $C$ voor
+waterdruppels die uit een pipet vallen. Met een telefoon die 240 beelden per seconde
+filmt, bepalen we de frequentie uit de vervorming van het silhouet; de massa per druppel
+volgt uit wegen en $\sigma$ uit de literatuur bij de gemeten temperatuur. Door pipetten
+met verschillende punt te gebruiken, varieert de massa; uit dezelfde data toetsen we ook
+of $f_2$ schaalt als $M^{-1/2}$. We verwachten een $C$ die binnen 5\,\% met $0{,}450$
+overeenkomt. Een proefmeting gaf al een duidelijk meetbare trilling, met $C$ binnen
 5\,\% van Rayleigh.
 
 
@@ -62,16 +57,16 @@ van het oppervlak. Een proefmeting gaf al een duidelijk meetbare trilling, met $
 
 Een vrije druppel trilt als een veer waarvan de oppervlaktespanning de veerconstante
 is: alleen $\sigma$ en de massa bepalen de frequentie. Daarom is een trillende druppel
-een contactloze tensiometer, zoals voor zwevende gesmolten metalen \cite{lohofer2020}. Dat werkt alleen als de formule van Rayleigh klopt
-én zijn aannames gelden. Onze
-onderzoeksvraag is: \emph{beschrijft de Rayleigh-formule de trillingsfrequentie van
-vallende druppels, en gelden zijn aannames?} Concreet: schaalt $f_2$ (1) als $M^{-1/2}$ en
-(2) als $\sigma^{1/2}$, en (3) is $C$ gelijk aan $\sqrt{8}/(2\pi)$?
+een contactloze tensiometer, zoals voor zwevende gesmolten metalen \cite{lohofer2020}.
+Dat werkt alleen als de constante in de formule van Rayleigh klopt. Onze
+onderzoeksvraag is: \emph{komt de constante $C$ in de Rayleigh-formule voor vallende
+waterdruppels overeen met $\sqrt{8}/(2\pi)$?} Daarnaast toetsen we met dezelfde data of
+$f_2$ schaalt als $M^{-1/2}$.
 
 \subsection*{Theorie}
 
-Voor een wrijvingsloze druppel met kleine
-amplitude geeft Rayleigh voor mode $l$ \cite{rayleigh1879,lamb1932}
+Voor een wrijvingsloze druppel met kleine amplitude geeft Rayleigh voor mode $l$
+\cite{rayleigh1879,lamb1932}
 \begin{equation}
   \omega_l^2 = l(l-1)(l+2)\,\frac{\sigma}{\rho R^3}.
 \end{equation}
@@ -81,51 +76,47 @@ Met $M=\tfrac43\pi R^3\rho$ en $f=\omega/2\pi$ volgt voor de grondmode
   \label{eq:f2}
 \end{equation}
 Dimensieanalyse legt $f\propto\sqrt{\sigma/M}$ vast; alleen de afleiding levert $C$.
-De afleiding neemt aan: (a) een kleine amplitude (boven ${\sim}10$\,\% hangt $f$ van de amplitude af
-\cite{becker1991}), (b) geen viscositeit, (c) een bolvormige rusttoestand, (d) een
-constante $\sigma$ en (e) een verwaarloosbare buitenstof.
+De afleiding neemt een kleine amplitude aan: boven ongeveer 10\,\% van de straal hangt de
+frequentie van de amplitude af \cite{becker1991}. Verder verwaarloost ze viscositeit en
+de lucht rond de druppel; voor water veranderen die $f_2$ minder dan 0,1\,\%.
 
-\subsection*{Opstelling en meetmethode}
+\subsection*{Methode}
 
-Een telefoon (Google Pixel 9a) filmt in slow motion met 240\,fps de eerste 8\,cm van de
-val, tegen een LED-paneel 30--50\,cm erachter. Een buret met kraantje voedt de naald. Bij
-240\,fps meten we tot $f_2\approx 50$\,Hz, dus pipetpunten van 1,6 tot 8\,mm
-($M\approx 25$--$120$\,mg, $f_2\approx 23$--$50$\,Hz). De tijdas controleren we met de
-100\,Hz-flikkering van het lichtnet, de schaal met de valversnelling. Per pipet filmen we
-20--30 druppels en wegen we $2\times 50$ druppels bij dezelfde druppelsnelheid. Vervuiling
-verlaagt $\sigma$: we gebruiken gedemineraliseerd water en raken de punt niet aan. Temperatuur, naalddiameters (schuifmaat) en een referentiepipet meten we elke sessie.
-
-\subsection*{Meetplan}
-Twee middagen van vier uur, van schone naar vervuilende vloeistoffen.
-Dag 1 (water): opbouw (45 min), 8--10 pipetten, daarna één pipet op 30\,cm hoogte en één
-bij drie druppelsnelheden.
-Dag 2: herhaling met vers water, dan water-ethanol (5--40 massaprocent;
-$\sigma$ 72--30\,mN/m \cite{vazquez1995}) met drie of vier
-pipetten per mengsel, zodat $M$ en $\sigma$ niet samen variëren; daarna water-glycerol
-(zesvoudige viscositeit) en tot slot verkennend een zeepoplossing bij
-drie druppelsnelheden, op apart glaswerk. Bij tijdgebrek vervallen eerst zeep en glycerol.
+Druppels gedemineraliseerd water vallen uit pipetten en naalden met verschillende punt
+(buitendiameter 1,6--8\,mm, gemeten met een schuifmaat), zodat $M$ varieert tussen
+ongeveer 25 en 120\,mg. Een telefoon (Google Pixel 9a) op een statief filmt in slow motion
+met 240\,fps de eerste 8\,cm van de val; focus en belichting staan vergrendeld op de
+punt. Bij 240\,fps meten we tot $f_2\approx 50$\,Hz, dus zo'n vijf beelden per periode.
+Achter de valbaan staat een uniforme achtergrondverlichting: een LED-paneel als de
+Makerspace dat beschikbaar stelt, anders een lamp die met papier is afgeplakt. De
+druppel is dan een donker silhouet. Omdat vervuiling $\sigma$ verlaagt, maken we de
+pipet schoon met alcoholdoekjes, laten we de alcohol volledig verdampen voor het
+druppelen, en raken we de punt daarna niet meer aan; de eerste druppels laten we
+ongefilmd vallen. Per pipet filmen we 20--30 druppels en wegen we twee keer 50 druppels
+bij dezelfde druppelsnelheid; de massa per druppel is de gemeten massa gedeeld door het
+aantal. De watertemperatuur meten we aan begin en eind van elke sessie, voor $\sigma$
+uit de literatuur \cite{iapws2014}. De tijdas controleren we met de 100\,Hz-flikkering van
+het lichtnet in de lamp.
 
 \subsection*{Data-analyse}
 
-Per beeld geeft een ellipsfit (OpenCV) aan het silhouet de asverhouding. Daaraan fitten
-we $A_0 e^{-t/\tau}\cos(2\pi f t+\varphi)+c$ vanaf de tweede periode; per pipet middelen
-we $f_2$. Voor (1) en (2) fitten we $\ln f_2 = a + n\ln M + m\ln\sigma$ over water en
-ethanol (verwacht $n=-0{,}5$, $m=0{,}5$), met $\sigma$ uit de literatuur bij de gemeten
-temperatuur; voor (3) fitten we vergelijking~\eqref{eq:f2} gewogen door de oorsprong aan
-de waterreeks, met de onzekerheid in $\sigma$ als systematische fout. Strijdig betekent
-een verschil groter dan $2u$. De aannames toetsen we zo: (a) $f_2$
-vroeg tegen laat in de trilling, en een spectrum (FFT) bevestigt $l=2$; (b) $\tau$
-tegen Lamb, $\tau=R^2/(5\nu)$ \cite{lamb1932}, en $C$ tegen het Ohnesorge-getal; (c) $f_2$
-op twee hoogtes; (d) $\sigma_\text{eff}=3Mf_2^2/(4\pi C^2)$ tegen de tijd tussen
-druppels; (e) schatten we af (circa 0{,}04\,\%).
+Per beeld bepalen we met OpenCV de omtrek van de druppel en uit de tweede momenten de
+asverhouding $h/b$. Daaraan fitten we $A_0 e^{-t/\tau}\cos(2\pi f t+\varphi)+c$; per pipet
+middelen we $f_2$ met de standaardfout. Voor $C$ fitten we vergelijking~\eqref{eq:f2}
+gewogen door de oorsprong aan alle pipetten, met de onzekerheid in $\sigma$ als
+systematische fout. Voor de schaling fitten we $\ln f_2 = a + n\ln M$ (verwacht
+$n=-0{,}5$). Strijdig betekent een verschil groter dan twee keer de onzekerheid. Een
+spectrum (FFT) bevestigt dat we mode $l=2$ meten, en door $f_2$ uit de eerste en tweede
+helft van de trilling te vergelijken, controleren we het effect van de amplitude. Op
+gesimuleerde video's in Python vindt de analyse de ingevoerde $C$ terug.
 
 \subsection*{Proof of concept}
 
 Op 17 december filmden we waterdruppels uit één naald (figuur~\ref{fig:poc}). Zeven
 druppels gaven $f_2 = 42{,}2 \pm 0{,}5$\,Hz; met 31,5\,mg per druppel (gewogen) is
 $C = 0{,}430 \pm 0{,}006$, 4,5\,\% onder Rayleigh. De tijdas klopt binnen 0,1\,\%. Het
-verschil past bij vervuiling (de punt werd aangeraakt) of de grote amplitude (22\,\%);
-dat onderscheiden we met schone metingen en aanname (a).
+verschil past bij vervuiling (de punt werd toen nog aangeraakt) of de grote amplitude
+(22\,\%); dat onderscheiden we met schone metingen en de amplitudecontrole.
 
 \begin{figure}[h]
   \centering
@@ -145,13 +136,16 @@ dat onderscheiden we met schone metingen en aanname (a).
   \hline
   Week 2.4 & Brainstorm, proefmetingen, literatuur, analysescript & \\
   Week 3.1 & Onderzoeksvoorstel schrijven & 20 december (hard) \\
-  Practicumdag 1 (4 uur) & Opbouw, waterreeks, tweede hoogte, druppelsnelheid, eerste analyse & \\
-  Tussen de dagen & Waterdata analyseren, meetplan dag 2 bijstellen & \\
-  Practicumdag 2 (4 uur) & Herhaling water, ethanol, glycerol, zeep (verkennend) & data compleet (zacht) \\
-  Week 3.2--3.3 & Analyse, herhaalmetingen, draft verslag & draft voor peer feedback (hard) \\
+  Practicumdag 1 (4 uur) & Opbouw en verlichting, eerste helft van de pipetten filmen en wegen, eerste analyse ter plekke & \\
+  Tussen de dagen & Data van dag 1 analyseren, methode zo nodig bijstellen & \\
+  Practicumdag 2 (4 uur) & Overige pipetten, herhaling van een deel van dag 1 (reproduceerbaarheid) & data compleet (zacht) \\
+  Week 3.2--3.3 & Analyse, eventuele herhaalmetingen, draft verslag & draft voor peer feedback (hard) \\
   Week 3.4 & Verslag afronden & vrijdag v\'o\'or week 5 (hard) \\
   \hline
 \end{tabular}
+
+Lopen we uit, dan meten we minder pipetten (minimaal vijf), maar niet minder druppels
+per pipet.
 
 
 %-------------------------------------------------------------------------
@@ -160,15 +154,16 @@ dat onderscheiden we met schone metingen en aanname (a).
 % Let op: het plan kan worden afgekeurd als de risico's niet in kaart zijn
 % gebracht of er onvoldoende is nagedacht over het minimaliseren ervan.
 
-De risico's zijn beperkt. Water in de buurt van de camera, lamp en voedingen kan
+De risico's zijn beperkt. Water in de buurt van de telefoon, lamp en voedingen kan
 kortsluiting of schade geven; we houden elektrische apparatuur buiten de valbaan,
 vangen druppels op in een bak en dweilen gemorst water direct op (ook tegen
 uitglijden). Glazen pipetten kunnen breken; we werken voorzichtig en ruimen
-glasscherven met stoffer en blik op. Felle verlichting kijken we niet direct in, en
-een lamp die warm wordt raken we alleen aan de behuizing aan. Ethanol is brandbaar;
-we houden de mengsels klein, afgedekt en weg van hete lampen. Glycerol en zeep maken de
-vloer glad: direct opnemen. Zeep meten we als laatste op apart glaswerk, omdat een spoor
-ervan de waterreeks bederft.
+glasscherven met stoffer en blik op. Een lamp die met papier is afgeplakt kan heet
+worden en het papier kan vlam vatten: we houden ruimte tussen papier en lamp, letten op
+de temperatuur en zetten de lamp uit wanneer we niet meten. Alcohol van de
+schoonmaakdoekjes is brandbaar; we gebruiken de doekjes en de alcohol uit de buurt van de
+lamp en laten de alcohol verdampen voordat de lamp dichtbij komt. Felle verlichting
+kijken we niet direct in.
 
 
 %-------------------------------------------------------------------------
