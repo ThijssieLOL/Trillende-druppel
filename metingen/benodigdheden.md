@@ -25,8 +25,9 @@ De maten hoeven niet precies te kloppen. Wat telt is een spreiding over het hele
 bereik, met ongeveer gelijke stappen. Handig:
 - injectienaalden met een stompe punt in verschillende diktes;
 - glazen of plastic Pasteur-pipetten;
-- plastic pipetpunten (bijv. 1000 µL) die je op verschillende hoogtes afknipt, voor de
-  grote diameters.
+- alleen als er geen punten van 4–7 mm zijn: plastic pipetpunten (bijv. 1000 µL). Zo'n
+  punt is conisch, dus hoe hoger je hem afknipt, hoe wijder de opening. Uit één punt
+  maak je zo de grote diameters.
 
 **Let op:** bij een plastic punt die slecht nat wordt, hangt de druppel aan de binnenrand
 en niet aan de buitenrand. Dan is de druppel lichter dan de tabel zegt. Weeg daarom bij
@@ -36,14 +37,14 @@ andere punt.
 Meet van elke punt de buitendiameter met een schuifmaat en noteer die in het labjournaal.
 
 ## Opstelling
-- telefoon met slow motion 240 fps (Pixel 9a), statief of klem
+- telefoon met slow motion 240 fps (Pixel 9a) en een lange USB-C-kabel (zelf mee)
+- statief met telefoonklem van de TU, liefst een die de USB-C-aansluiting vrijlaat, zodat de telefoon tijdens het filmen aan de kabel kan (opladen en overzetten zonder te verplaatsen)
 - achtergrondlicht: lamp(en) achter de valbaan met **papier direct over de opening van de
   lamp** (de opname van 17 dec om 15:35, die de proof of concept werd), of een LED-paneel
   van de Makerspace op volle helderheid. **Niet** een vel papier vlak achter de druppel: dat
   gaf te weinig contrast en een vage, vegende druppel.
   Laat de valbaan voor één lichtvlak lopen, zonder naad tussen twee lampen.
 - statief voor de pipet, plus toevoer: buret met kraantje of een spuit (geen vinger onder de punt)
-- opvangbak onder de valbaan
 
 ## Meten
 - weegschaal (0,1 mg of beter 1 mg) en een bekertje om druppels in op te vangen
