@@ -85,8 +85,7 @@ de lucht rond de druppel; voor water veranderen die $f_2$ minder dan 0,1\,\%.
 Druppels gedemineraliseerd water vallen uit zes pipetten en naalden met een
 buitendiameter van ongeveer 1,5 tot 7\,mm (gemeten met een schuifmaat), zodat $M$
 varieert tussen ongeveer 25 en 120\,mg. Een telefoon (Google Pixel 9a) op een statief filmt in slow motion
-met 240\,fps de eerste 8\,cm van de val; focus en belichting staan vergrendeld op de
-punt. Bij 240\,fps meten we tot $f_2\approx 50$\,Hz.
+met 240\,fps de eerste 8\,cm van de val. Bij 240\,fps meten we tot $f_2\approx 50$\,Hz.
 Als achtergrondverlichting dienen lampen achter de valbaan waarvan de opening met
 papier is afgeplakt, of een LED-paneel als de Makerspace dat beschikbaar stelt. De
 druppel is dan een donker silhouet; een vel papier vlak achter de druppel geeft te
@@ -105,7 +104,7 @@ asverhouding $h/b$. Daaraan fitten we $A_0 e^{-t/\tau}\cos(2\pi f t+\varphi)+c$;
 middelen we $f_2$ met de standaardfout. Voor $C$ fitten we vergelijking~\eqref{eq:f2}
 gewogen door de oorsprong aan alle pipetten, met de onzekerheid in $\sigma$ als
 systematische fout. Voor de schaling fitten we $\ln f_2 = a + n\ln M$ (verwacht
-$n=-0{,}5$). Strijdig betekent een verschil groter dan twee keer de onzekerheid. Een
+$n=-0{,}5$). Strijdig betekent: een verschil groter dan $2u$. Een
 spectrum (FFT) bevestigt dat we mode $l=2$ meten, en door $f_2$ uit de eerste en tweede
 helft van de trilling te vergelijken, controleren we het effect van de amplitude. Op
 gesimuleerde video's in Python vindt de analyse de ingevoerde $C$ terug.
@@ -122,9 +121,9 @@ verschil past bij vervuiling (de punt werd toen nog aangeraakt) of de grote ampl
   \centering
   \includegraphics[width=\linewidth]{images/proof_of_concept.pdf}
   \caption{Asverhouding $h/b$ van drie waterdruppels uit één naald tegen de tijd $t$ na het
-    loskomen, gefilmd met 240\,fps (punten). Lijnen: fit van
+    loskomen, met 240\,fps (punten). Lijnen: fit van
     $h/b = A_0 e^{-t/\tau}\cos(2\pi f_2 t+\varphi)+c$, met $f_2 = 43{,}5 \pm 0{,}2$;
-    $41{,}1 \pm 0{,}3$ en $40{,}9 \pm 0{,}2$\,Hz. Links: één druppel, elke 8,3\,ms.}
+    $41{,}1 \pm 0{,}3$ en $40{,}9 \pm 0{,}2$\,Hz. Links: één druppel om de 8,3\,ms, van linksboven naar rechtsonder.}
   \label{fig:poc}
 \end{figure}
 
@@ -157,18 +156,17 @@ verschil past bij vervuiling (de punt werd toen nog aangeraakt) of de grote ampl
 %-------------------------------------------------------------------------
 \section*{Beschrijving van het tijdspad}
 % Welke activiteiten wanneer? Geef zachte en harde deadlines.
-% TODO: weeknummers en data controleren op het rooster in Brightspace.
+% Weeknummers per kwartaal (2.6 = kwartaal 2, week 6). TODO: practicumdata controleren op het rooster in Brightspace.
 \begin{tabular}{lp{7cm}l}
   \hline
   \textbf{Wanneer} & \textbf{Activiteit} & \textbf{Deadline} \\
   \hline
-  Week 2.4 & Brainstorm, proefmetingen, literatuur, analysescript & \\
-  Week 3.1 & Onderzoeksvoorstel schrijven & 20 december (hard) \\
-  Practicumdag 1 (4 uur) & Opbouw en verlichting, eerste helft van de pipetten filmen en wegen, eerste analyse ter plekke & \\
+  Week 2.6 (14--18 dec) & Brainstorm, proefmetingen, literatuur, analysescript, onderzoeksvoorstel & 20 december (hard) \\
+  Week 2.7, practicumdag 1 (4 uur) & Opbouw en verlichting, eerste helft van de pipetten filmen en wegen, eerste analyse ter plekke & \\
   Tussen de dagen & Data van dag 1 analyseren, methode zo nodig bijstellen & \\
-  Practicumdag 2 (4 uur) & Overige pipetten, herhaling van een deel van dag 1 (reproduceerbaarheid) & data compleet (zacht) \\
-  Week 3.2--3.3 & Analyse, eventuele herhaalmetingen, draft verslag & draft voor peer feedback (hard) \\
-  Week 3.4 & Verslag afronden & vrijdag v\'o\'or week 5 (hard) \\
+  Week 2.7--2.8, practicumdag 2 (4 uur) & Overige pipetten, herhaling van een deel van dag 1 (reproduceerbaarheid) & data compleet (zacht) \\
+  Week 2.8 & Analyse, eventuele herhaalmetingen, draft verslag & draft voor peer feedback (hard) \\
+  Daarna & Verslag afronden & vrijdag v\'o\'or week 5 (hard) \\
   \hline
 \end{tabular}
 
