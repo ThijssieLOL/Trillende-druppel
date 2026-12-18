@@ -1,5 +1,7 @@
 # Benodigdheden (versie 18 dec: toets van C, alleen water)
 
+De korte lijst voor het practicum staat ook in het onderzoeksvoorstel (sectie Benodigdheden). Hier staat de uitleg erbij.
+
 ## Pipetten en naalden: zes punten
 Doel: druppels van ~25 tot ~120 mg, verdeeld over het bereik. De ondergrens komt van
 de camera: bij 240 fps zijn ~5 beelden per periode nodig, dus f₂ ≲ 50 Hz, dus M ≳ 25 mg.
